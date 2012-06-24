@@ -15,7 +15,7 @@
 ##Share tab (new)
 
 * Added options:
-* * Standard path value
+* *  Standard path value
 * * Personalised path with open-path-button
 * * No path at all
 
