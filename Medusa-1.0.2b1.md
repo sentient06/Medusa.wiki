@@ -4,7 +4,7 @@
 
 # Virtual Machine's Manager
 
-* Window title changed from "< VM name >" to "< VM name > Settings"
+* Window title changed from "[VM name]" to "[VM name] Settings"
 
 ##Display tab
 
