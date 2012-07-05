@@ -1,0 +1,31 @@
+[[Main window]]
+
+*All buttons redesigned
+*Added "duplicate" option
+*Added "run" option
+*"Return" key binding to "create" buttons
+
+[[Preferences window]]
+
+*Fixed bug that had no selected option by default
+*New code to load subviews with different sizes.
+
+[[Splash window]]
+
+*Completely remade window
+
+[[Settings window]]
+
+*Added memory options
+
+[[Hidden (not so obvious) features]]
+
+*Added advanced tab in preferences window (alpha)
+*Moved Sheepshaver option to advanced tab
+*Ability to show hidden alpha tabs and options all over the application
+*Added QuartzCore framework to work with Wizard animations
+
+[[Not implemented / Not complete]]
+
+*New wizard window with step-by-step settings
+*New links to download Basilisk II
