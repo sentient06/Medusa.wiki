@@ -14,3 +14,8 @@
 ==To be released==
 
 *[[Medusa 1.1b]]
+
+==Roadmap==
+
+*[[Requested features]]
+*[[Features on sight]]
