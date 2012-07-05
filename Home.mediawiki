@@ -10,3 +10,4 @@
 
 *[[Medusa 1b1]]
 *[[Medusa 1.0.2b1]]
+*[[Medusa 1.1b]]
