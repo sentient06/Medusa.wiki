@@ -35,13 +35,23 @@
 **Emulator launching capability
 
 *[[Medusa 1.0.0b]] - ''released''
-**Ability to store a list of ROM files;
-**Ability to store a list of Disk files with extensions DSK and HFV;
-**Ability to create different Virtual Machines provided there are ROM files;
-**Ability to set the disks available for a given Virtual Machine;
-**Ability to choose a boot disk in the list;
-**Ability to change display settings;
+**Ability to store a list of ROM files
+**Ability to store a list of Disk files with extensions DSK and HFV
+**Ability to create different Virtual Machines provided there are ROM files
+**Ability to set the disks available for a given Virtual Machine
+**Ability to choose a boot disk in the list
+**Ability to change display settings
 **Ability to execute a fixed-path Basilisk II application
 
 *[[Medusa 1.0.1b]] ''released''
+**Added support for shared directory on Virtual Machines
+**New splash window explaining the basic workflow of the application
+
 *[[Medusa 1.0.2b]] ''released''
+**The main window's interface is redesigned to be more intuitive
+**There are more options on the Virtual Machine's creation
+**Fixed the computer model and ROM information, mistakenly mixed up
+**New ability to duplicate a Virtual Machine
+**Details window was renamed "Settings"
+**New memory settings available
+**New "assets" window to join together drives and rom files management
