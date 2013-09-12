@@ -3,7 +3,7 @@ Medusa is an open-source cocoa application designed for Mac OS X 10.6, 10.7 and 
 
 ==Roadmap==
 
-*[[Requested features]]
+*[[Requests Requested features]]
 *[[Being developed]]
 
 ==See more==
