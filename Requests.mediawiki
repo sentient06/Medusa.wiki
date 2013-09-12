@@ -2,9 +2,9 @@
 *Ability to detect current screen resolution (use in video settings)
 *Ability to drag&drop disk images into setting window
 *''Possibility to accept .img and .dmg files as disk images (in development)''
-*CPU types
-*Keyboard layout
-*Network
+*CPU types setting support
+*Keyboard layout setting support
+*Network settings support
 *''JIT compilation option (in development)''
-*<s>New icon</s> (done)
+*''<s>New icon</s> (done)''
 *<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
