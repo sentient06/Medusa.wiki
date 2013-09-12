@@ -1,5 +1,3 @@
-==Software history==
-
 *Medusa pre-alpha - not released
 **Data-model's initial structure with basic entities and relationships
 **Database filled with real-world examples
