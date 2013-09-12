@@ -34,7 +34,7 @@
 **Preferences interface
 **Emulator launching capability
 
-*[[Medusa 1b]] - ''released''
+*[[Medusa 1.0.0b]] - ''released''
 **Ability to store a list of ROM files;
 **Ability to store a list of Disk files with extensions DSK and HFV;
 **Ability to create different Virtual Machines provided there are ROM files;
@@ -43,6 +43,5 @@
 **Ability to change display settings;
 **Ability to execute a fixed-path Basilisk II application
 
-*[[Medusa 1.0.2b1]] ''released''
-*[[Medusa 1.1b]] not released
-*[[Medusa 1.2b]] to be released
+*[[Medusa 1.0.1b]] ''released''
+*[[Medusa 1.0.2b]] ''released''
