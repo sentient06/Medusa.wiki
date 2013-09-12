@@ -1,0 +1,5 @@
+- Ability to detect current screen resolution (use in video settings);
+- CPU types;
+- Keyboard layout;
+- Network;
+- JIT compilation.
