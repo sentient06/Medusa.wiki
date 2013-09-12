@@ -55,3 +55,8 @@
 **Details window was renamed "Settings"
 **New memory settings available
 **New "assets" window to join together drives and rom files management
+
+*[[Medusa 1.0.3b]] in progress
+**Re-factored interface
+**Dropping splash window (no remorse)
+**Application-nested Basilisk emulator (no need to download it anymore)
