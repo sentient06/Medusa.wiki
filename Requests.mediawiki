@@ -4,5 +4,5 @@
 *Keyboard layout
 *Network
 *JIT compilation option
-*New icon
-*Option to generate writable DMG files to be used as disks - will not be implemented, check HFSUtils GUI instead.
+*<s>New icon</s> (done)
+*<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
