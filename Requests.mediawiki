@@ -1,5 +1,8 @@
-*Ability to detect current screen resolution (use in video settings);
-*CPU types;
-*Keyboard layout;
-*Network;
-*JIT compilation.
+*''Removal of invisible preferences file form the user's home directory (in development)''
+*Ability to detect current screen resolution (use in video settings)
+*CPU types
+*Keyboard layout
+*Network
+*JIT compilation option
+*New icon
+*Option to generate writable DMG files to be used as disks - will not be implemented, check HFSUtils GUI instead.
