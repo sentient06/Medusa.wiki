@@ -1,9 +1,48 @@
 ==Software history==
 
-*[[Medusa pre-alpha]] - not released
-*[[Medusa alpha]] - not released
-*[[Medusa 1b]] - not released
-*[[Medusa 1b1]] - ''released''
+*Medusa pre-alpha - not released
+**Data-model's initial structure with basic entities and relationships
+**Database filled with real-world examples
+**Basic bindings and display of data
+**Basic ROM files access and guessing
+
+*Medusa 0.0.1a1 - not released
+**Basic icon
+**Basic interface design
+**Basic controllers
+**Abstracting data access in model class
+**Basic list view
+**Basic secondary view
+**Basic view bindings for secondary view
+
+*Medusa 0.0.1a2 - not released
+**Re-factored view
+**Disks retrieved from database, binding to view
+**Disk capacity and name of mac model from ROM file
+**Changing database to SQLite format
+**Virtual machine creation's action
+**Secondary view renamed "details"
+
+*Medusa 0.0.1a3 - not released
+**Working inclusion of data
+**Basic saving action for preferences file
+
+*Medusa 1.0.0a1 - not released
+**Basic interface to test ROM
+**Basic interface to test edition
+**Drag & drop support
+**Preferences interface
+**Emulator launching capability
+
+*[[Medusa 1b]] - ''released''
+**Ability to store a list of ROM files;
+**Ability to store a list of Disk files with extensions DSK and HFV;
+**Ability to create different Virtual Machines provided there are ROM files;
+**Ability to set the disks available for a given Virtual Machine;
+**Ability to choose a boot disk in the list;
+**Ability to change display settings;
+**Ability to execute a fixed-path Basilisk II application
+
 *[[Medusa 1.0.2b1]] ''released''
 *[[Medusa 1.1b]] not released
 *[[Medusa 1.2b]] to be released
