@@ -259,6 +259,8 @@ Set this to "true" to disable the GUI preferences editor and GUI error alerts. A
 
 ==Unix==
 
+ (Not formatted yet...)
+
 keycodes <"true" or "false">
 keycodefile <keycodes file path>
 
