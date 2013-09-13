@@ -1,9 +1,9 @@
 '''Completed on v1.1.0a1:'''
 *<s>''Removal of Basilisk's invisible preferences file from the user's home directory</s> (done)''
 *<s>''Possibility to accept .img and .dmg files as disk images</s> (done)''
-*''<s>JIT compilation option</s> (done)''
 *''<s>New icon</s> (done)''
 '''Still in progress:'''
+*''<s>JIT compilation option</s> (done, buggy)''
 *''CPU types setting support (done. but something is buggy...)''
 '''Maybe next version:'''
 *Network settings support
