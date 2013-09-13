@@ -7,7 +7,7 @@ Basilisk II is configured via the preferences file, which is a text file usually
 
 If no preferences file is present, Basilisk II will create one with the default settings upon startup.
 
-The preferences file can be elsewhere if Basilisk starts with the `--config` parameter.
+The preferences file can be elsewhere if Basilisk starts with the <code>--config</code> parameter.
 
 ===Preferences File Format===
 
