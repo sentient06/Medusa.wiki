@@ -2,7 +2,7 @@
 *Ability to detect current screen resolution (use in video settings)
 *Ability to drag&drop disk images into setting window
 *<s>''Possibility to accept .img and .dmg files as disk images (done)</s>''
-*CPU types setting support
+*''CPU types setting support (in development)''
 *Keyboard layout setting support
 *Network settings support
 *''JIT compilation option (in development)''
