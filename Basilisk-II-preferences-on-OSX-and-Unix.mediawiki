@@ -75,31 +75,53 @@ Usage: <code>screen <video mode></code>
 
 This item describes the type of video display to be used by default for Basilisk II. If you are using a Mac Classic ROM, the display is always 1-bit 512x342 and this item is ignored. The format of the "video mode" is platform specific.
 
-Unix:
+=====Unix=====
+
 The "video mode" is one of the following:
-win/<width>/<height>
+
+<code>win/<width>/<height></code>
+
 Color display in an X11 window of the given size. There are several resolutions and color depths available. The set of color depths depends on the capabilities of the X11 server, the operating system, and Basilisk II compile-time options, but 1 bit and the default depth of the X11 screen should always be available.
-dga/<width>/<height>
-[if Basilisk II was configured with --enable-xf86-dga]
+
+<code>dga/<width>/<height></code>
+
+(if Basilisk II was configured with "--enable-xf86-dga")
+
 Full-screen display using the XFree86 DGA extension. The color depth (8/15/24 bit) depends on the depth of the underlying X11 screen.
+
 "width" and "height" specify the maximum width/height to use.
-Saying "dga/0/0" means "complete screen".
-dga/<frame buffer name>
-[if Basilisk II was configured with --enable-fbdev-dga]
+
+"dga/0/0" means "complete screen".
+
+<code>dga/<frame buffer name></code>
+
+(if Basilisk II was configured with --enable-fbdev-dga)
+
 Full-screen display using the frame buffer device /dev/fb. The color depth (8/15/24 bit) depends on the depth of the underlying X11 screen.
+
 The "frame buffer name" is looked up in the "fbdevices" file (whose path can be specified with the "fbdevicefile" prefs item) to determine certain characteristics of the device (doing a "ls -l /dev/fb" should tell you what your frame buffer name is).
 
-Mac OS X:
+=====Mac OS X=====
+
 The "video mode" is one of the following:
+<code>
 win/<width>/<height>
 win/<width>/<height>/<bits per pixel>
-A refreshed (and buffered) Quartz window.
+</code>
+
+A refreshed (and buffered) Quartz window:
+<code>
 full/<width>/<height>
 full/<width>/<height>/<bits per pixel>
+</code>
+
 A CGDirectDisplay full screen mode. <bits> can currently be 8, 16 or 32.
+
 If not specified, the default is 32. There is currently no way to switch between the Mac OS X and Basilisk II display, but Apple-Option-Escape instantly and safely terminates the Basilisk II program.
 
-seriala <serial port description>
+====Serial ports====
+
+Usage: <code>seriala <serial port description></code>
 
 This item describes the serial port to be used as Port A (Modem Port) by Basilisk II. If no "seriala" line is given, Basilisk II will try to automatically detect and use installed serial ports. The "serial port description" is a platform-dependant description of a serial port.
 
