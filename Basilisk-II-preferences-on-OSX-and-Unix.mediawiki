@@ -1,22 +1,20 @@
-    There is no updated information concerning the pure edition of the Basilisk Preferences. I'll copy here the information I got from Basilisk II's website and the source code. With time, I will slowly completing this list to have a convenient reference on this matter.
-
+There is no updated information concerning the pure edition of the Basilisk Preferences. I'll copy here the information I got from Basilisk II's website and the source code. With time, I will slowly completing this list to have a convenient reference on this matter.
 
 ==Configuration==
 
 ===General rules===
 Basilisk II is configured via the preferences file, which is a text file usually stored in the home directory of the user as so: `~/.basilisk_ii_prefs`.
- 
+
 If no preferences file is present, Basilisk II will create one with the default settings upon startup.
 
 The preferences file can be elsewhere if Basilisk starts with the `--config` parameter.
 
 ===Preferences File Format===
 
-
 The preferences file is a text file editable with any text editor.
 Each line in this file has the format "keyword value" and describes one preferences item. For each keyword, the meaning of the "value" string may vary across platforms. The following keywords exist:
 
-disk <volume description>
+`disk <volume description>`
 
 This item describes one MacOS volume to be mounted by Basilisk II.
 There can be multiple "disk" lines in the preferences file. Basilisk II can handle hardfiles (byte-per-byte images of HFS volumes in a file on the host system), HFS partitions on hard disks etc., and MacOS-partitioned disks (it can only access the first partition, though). The "volume description" is either the pathname of a hardfile or a platform-dependant description of an HFS partition or drive. If the volume description is prefixed by an asterisk ("*"), the volume is write protected for MacOS.
