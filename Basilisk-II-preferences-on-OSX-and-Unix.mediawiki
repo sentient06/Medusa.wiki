@@ -16,6 +16,7 @@ The preferences file can be elsewhere if Basilisk starts with the <code>--config
 The preferences file is a text file editable with any text editor.
 Each line in this file has the format "keyword value" and describes one preferences item. For each keyword, the meaning of the "value" string may vary across platforms. The following keywords exist:
 
+----
 ====Disks====
 
 Usage: <code>disk <volume description></code>
@@ -45,6 +46,7 @@ Usage: <code>cdrom <CD-ROM drive description></code>
 
 This item describes one CD-ROM drive to be used by Basilisk II. There can be multiple "cdrom" lines in the preferences file. If no "cdrom" line is given, Basilisk II will try to automatically detect and use installed CD-ROM drives. The format of the "CD-ROM drive description" is the same as that of "disk" lines.
 
+----
 ====Shared folder====
 
 Usage: <code>extfs <direcory path></code>
@@ -54,6 +56,7 @@ All objects contained in that directory are accessible by Mac applications.
 
 This feature is only available when File System Manager V1.2 or later is installed on the Mac side. FSM 1.2 is built-in beginning with MacOS 7.6 and can be installed as a system extension (downloadable from Apple, look for the FSM SDK in the developer section) for earlier MacOS versions.
 
+----
 ====SCSI====
 
 Usage: <code>scsi0 <SCSI target> ... scsi6 <SCSI target></code>
@@ -63,12 +66,13 @@ The format of the "SCSI target" is platform specific.
 
 =====Linux=====
 
-The "SCSI target" has to be the name of a device that complies to the Generic SCSI driver API. On a standard Linux installation, these devices are "/dev/sg0", "/dev/sg1" etc. Note that you must have appropriate access rights to these devices and that Generic SCSI support has to be compiled into the kernel.
+The "SCSI target" has to be the name of a device that complies to the Generic SCSI driver API. On a standard Linux installation, these devices are <code>/dev/sg0</code>, <code>/dev/sg1</code> etc. Note that you must have appropriate access rights to these devices and that Generic SCSI support has to be compiled into the kernel.
 
 =====FreeBSD=====
 
-The "SCSI target" has the format "<id>/<lun>" (e.g. "2/0").
+The "SCSI target" has the format <code><id>/<lun></code> (i.e. "2/0").
 
+----
 ====Screen====
 
 Usage: <code>screen <video mode></code>
