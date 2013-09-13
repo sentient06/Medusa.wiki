@@ -14,7 +14,9 @@ The preferences file can be elsewhere if Basilisk starts with the <code>--config
 The preferences file is a text file editable with any text editor.
 Each line in this file has the format "keyword value" and describes one preferences item. For each keyword, the meaning of the "value" string may vary across platforms. The following keywords exist:
 
-====disk <volume description>====
+====Disks====
+
+Usage: <code>disk <volume description></code>
 
 This item describes one MacOS volume to be mounted by Basilisk II.
 There can be multiple "disk" lines in the preferences file. Basilisk II can handle hardfiles (byte-per-byte images of HFS volumes in a file on the host system), HFS partitions on hard disks etc., and MacOS-partitioned disks (it can only access the first partition, though). The "volume description" is either the pathname of a hardfile or a platform-dependant description of an HFS partition or drive.
@@ -29,15 +31,20 @@ To specify an HFS partition, simply specify its path, i.e. <code>/dev/sda5</code
 
 If you want to access a MacOS-partitioned hard disk or removable volume (Jaz, Zip etc.) and your operating system doesn't understand MacOS partition tables, you can specify the block device name (e.g. "/dev/sda") to access the first HFS partition on the device. Under Linux, if you don't specify any volumes, Basilisk II will search /etc/fstab for unmounted HFS partitions and use these.
 
-====floppy <floppy drive description>====
+====Floppy disks====
+
+Usage: <code>floppy <floppy drive description></code>
 
 This item describes one floppy drive to be used by Basilisk II. There can be multiple "floppy" lines in the preferences file. If no "floppy" line is given, Basilisk II will try to automatically detect and use installed floppy drives. The format of the "floppy drive description" is the same as that of "disk" lines.
 
-====cdrom <CD-ROM drive description>====
+====CD-ROM disks====
+
+Usage: <code>cdrom <CD-ROM drive description></code>
 
 This item describes one CD-ROM drive to be used by Basilisk II. There can be multiple "cdrom" lines in the preferences file. If no "cdrom" line is given, Basilisk II will try to automatically detect and use installed CD-ROM drives. The format of the "CD-ROM drive description" is the same as that of "disk" lines.
 
-====extfs <direcory path>====
+====Shared folder====
+Usage: <code>extfs <direcory path></code>
 
 This item specifies the root directory for the "Host Directory Tree" file system (the "Unix/BeOS/Amiga/..." icon on the Finder desktop).
 All objects contained in that directory are accessible by Mac applications.
