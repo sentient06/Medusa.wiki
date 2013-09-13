@@ -14,44 +14,50 @@ The preferences file can be elsewhere if Basilisk starts with the <code>--config
 The preferences file is a text file editable with any text editor.
 Each line in this file has the format "keyword value" and describes one preferences item. For each keyword, the meaning of the "value" string may vary across platforms. The following keywords exist:
 
-`disk <volume description>`
+====disk <volume description>====
 
 This item describes one MacOS volume to be mounted by Basilisk II.
-There can be multiple "disk" lines in the preferences file. Basilisk II can handle hardfiles (byte-per-byte images of HFS volumes in a file on the host system), HFS partitions on hard disks etc., and MacOS-partitioned disks (it can only access the first partition, though). The "volume description" is either the pathname of a hardfile or a platform-dependant description of an HFS partition or drive. If the volume description is prefixed by an asterisk ("*"), the volume is write protected for MacOS.
+There can be multiple "disk" lines in the preferences file. Basilisk II can handle hardfiles (byte-per-byte images of HFS volumes in a file on the host system), HFS partitions on hard disks etc., and MacOS-partitioned disks (it can only access the first partition, though). The "volume description" is either the pathname of a hardfile or a platform-dependant description of an HFS partition or drive.
+
+If the volume description is prefixed by an asterisk ("*"), the volume is write protected for MacOS.
 
 Basilisk II can also handle some types of Mac "disk image" files directly, as long as they are uncompressed and unencoded.
 
-Unix:
-To specify an HFS partition, simply specify its path (e.g. "/dev/sda5").
+=====Unix=====
+
+To specify an HFS partition, simply specify its path, i.e. <code>/dev/sda5</code>.
+
 If you want to access a MacOS-partitioned hard disk or removable volume (Jaz, Zip etc.) and your operating system doesn't understand MacOS partition tables, you can specify the block device name (e.g. "/dev/sda") to access the first HFS partition on the device. Under Linux, if you don't specify any volumes, Basilisk II will search /etc/fstab for unmounted HFS partitions and use these.
 
-floppy <floppy drive description>
+====floppy <floppy drive description>====
 
 This item describes one floppy drive to be used by Basilisk II. There can be multiple "floppy" lines in the preferences file. If no "floppy" line is given, Basilisk II will try to automatically detect and use installed floppy drives. The format of the "floppy drive description" is the same as that of "disk" lines.
 
-cdrom <CD-ROM drive description>
+====cdrom <CD-ROM drive description>====
 
 This item describes one CD-ROM drive to be used by Basilisk II. There can be multiple "cdrom" lines in the preferences file. If no "cdrom" line is given, Basilisk II will try to automatically detect and use installed CD-ROM drives. The format of the "CD-ROM drive description" is the same as that of "disk" lines.
 
-extfs <direcory path>
+====extfs <direcory path>====
 
 This item specifies the root directory for the "Host Directory Tree" file system (the "Unix/BeOS/Amiga/..." icon on the Finder desktop).
 All objects contained in that directory are accessible by Mac applications.
 
 This feature is only available when File System Manager V1.2 or later is installed on the Mac side. FSM 1.2 is built-in beginning with MacOS 7.6 and can be installed as a system extension (downloadable from Apple, look for the FSM SDK in the developer section) for earlier MacOS versions.
 
-scsi0 <SCSI target> ... scsi6 <SCSI target>
+====scsi0 <SCSI target> ... scsi6 <SCSI target>====
 
 These items describe the SCSI target to be used for a given Mac SCSI ID by Basilisk II. Basilisk II emulates the old SCSI Manager and allows to assign a different SCSI target (they don't even have to be on the same SCSI bus) for each SCSI ID (0..6) as seen by the MacOS. "scsi0" describes the target for ID 0, "scsi1" the target for ID 1 etc.
 The format of the "SCSI target" is platform specific.
 
-Linux:
+=====Linux=====
+
 The "SCSI target" has to be the name of a device that complies to the Generic SCSI driver API. On a standard Linux installation, these devices are "/dev/sg0", "/dev/sg1" etc. Note that you must have appropriate access rights to these devices and that Generic SCSI support has to be compiled into the kernel.
 
-FreeBSD:
+=====FreeBSD=====
+
 The "SCSI target" has the format "<id>/<lun>" (e.g. "2/0").
 
-screen <video mode>
+====screen <video mode>====
 
 This item describes the type of video display to be used by default for Basilisk II. If you are using a Mac Classic ROM, the display is always 1-bit 512x342 and this item is ignored. The format of the "video mode" is platform specific.
 
