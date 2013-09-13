@@ -2,22 +2,22 @@ __NOTOC__
 
 There is no updated information concerning the pure edition of the Basilisk Preferences. I'll copy here the information I got from Basilisk II's website and the source code. With time, I will slowly completing this list to have a convenient reference on this matter.
 
-==Configuration==
+=Configuration=
 
-===General rules===
+==General rules==
 Basilisk II is configured via the preferences file, which is a text file usually stored in the home directory of the user as so: <code>~/.basilisk_ii_prefs</code>.
 
 If no preferences file is present, Basilisk II will create one with the default settings upon startup.
 
 The preferences file can be elsewhere if Basilisk starts with the <code>--config</code> parameter.
 
-===Preferences File Format===
+==Preferences File Format==
 
 The preferences file is a text file editable with any text editor.
 Each line in this file has the format "keyword value" and describes one preferences item. For each keyword, the meaning of the "value" string may vary across platforms. The following keywords exist:
 
 ----
-====Disks====
+===Disks===
 
 Usage: <code>disk <volume description></code>
 
@@ -28,26 +28,26 @@ If the volume description is prefixed by an asterisk ("*"), the volume is write 
 
 Basilisk II can also handle some types of Mac "disk image" files directly, as long as they are uncompressed and unencoded.
 
-=====Unix=====
+====Unix====
 
 To specify an HFS partition, simply specify its path, i.e. <code>/dev/sda5</code>.
 
 If you want to access a MacOS-partitioned hard disk or removable volume (Jaz, Zip etc.) and your operating system doesn't understand MacOS partition tables, you can specify the block device name (e.g. "/dev/sda") to access the first HFS partition on the device. Under Linux, if you don't specify any volumes, Basilisk II will search /etc/fstab for unmounted HFS partitions and use these.
 
-====Floppy disks====
+===Floppy disks===
 
 Usage: <code>floppy <floppy drive description></code>
 
 This item describes one floppy drive to be used by Basilisk II. There can be multiple "floppy" lines in the preferences file. If no "floppy" line is given, Basilisk II will try to automatically detect and use installed floppy drives. The format of the "floppy drive description" is the same as that of "disk" lines.
 
-====CD-ROM disks====
+===CD-ROM disks===
 
 Usage: <code>cdrom <CD-ROM drive description></code>
 
 This item describes one CD-ROM drive to be used by Basilisk II. There can be multiple "cdrom" lines in the preferences file. If no "cdrom" line is given, Basilisk II will try to automatically detect and use installed CD-ROM drives. The format of the "CD-ROM drive description" is the same as that of "disk" lines.
 
 ----
-====Shared folder====
+===Shared folder===
 
 Usage: <code>extfs <direcory path></code>
 
@@ -57,38 +57,38 @@ All objects contained in that directory are accessible by Mac applications.
 This feature is only available when File System Manager V1.2 or later is installed on the Mac side. FSM 1.2 is built-in beginning with MacOS 7.6 and can be installed as a system extension (downloadable from Apple, look for the FSM SDK in the developer section) for earlier MacOS versions.
 
 ----
-====SCSI====
+===SCSI===
 
 Usage: <code>scsi0 <SCSI target> ... scsi6 <SCSI target></code>
 
 These items describe the SCSI target to be used for a given Mac SCSI ID by Basilisk II. Basilisk II emulates the old SCSI Manager and allows to assign a different SCSI target (they don't even have to be on the same SCSI bus) for each SCSI ID (0..6) as seen by the MacOS. "scsi0" describes the target for ID 0, "scsi1" the target for ID 1 etc.
 The format of the "SCSI target" is platform specific.
 
-=====Linux=====
+====Linux====
 
 The "SCSI target" has to be the name of a device that complies to the Generic SCSI driver API. On a standard Linux installation, these devices are <code>/dev/sg0</code>, <code>/dev/sg1</code> etc. Note that you must have appropriate access rights to these devices and that Generic SCSI support has to be compiled into the kernel.
 
-=====FreeBSD=====
+====FreeBSD====
 
 The "SCSI target" has the format <code><id>/<lun></code> (i.e. "2/0").
 
 ----
-====Screen====
+===Screen===
 
 Usage: <code>screen <video mode></code>
 
 This item describes the type of video display to be used by default for Basilisk II. If you are using a '''Mac Classic ROM''', the display is always '''1-bit 512x342''' and this item is ignored. The format of the "video mode" is platform specific.
 
-=====Unix=====
+====Unix====
 
 The "video mode" is one of the following:
 
-======Default======
+=====Default=====
 <code>win/<width>/<height></code>
 
 Color display in an X11 window of the given size. There are several resolutions and color depths available. The set of color depths depends on the capabilities of the X11 server, the operating system, and Basilisk II compile-time options, but 1 bit and the default depth of the X11 screen should always be available.
 
-======if Basilisk II was configured with "--enable-xf86-dga"======
+=====if Basilisk II was configured with "--enable-xf86-dga"=====
 
 <code>dga/<width>/<height></code>
 
@@ -98,7 +98,7 @@ Full-screen display using the XFree86 DGA extension. The color depth (8/15/24 bi
 
 "dga/0/0" means "complete screen".
 
-======if Basilisk II was configured with --enable-fbdev-dga======
+=====if Basilisk II was configured with --enable-fbdev-dga=====
 
 <code>dga/<frame buffer name></code>
 
@@ -106,7 +106,7 @@ Full-screen display using the frame buffer device /dev/fb. The color depth (8/15
 
 The "frame buffer name" is looked up in the "fbdevices" file (whose path can be specified with the "fbdevicefile" prefs item) to determine certain characteristics of the device (doing a "ls -l /dev/fb" should tell you what your frame buffer name is).
 
-=====Mac OS X=====
+====Mac OS X====
 
 The "video mode" is one of the following:
 
@@ -122,29 +122,32 @@ A CGDirectDisplay full screen mode. "bits" can currently be 8, 16 or 32.
 
 If not specified, the default is 32. There is currently no way to switch between the Mac OS X and Basilisk II display, but Apple-Option-Escape instantly and safely terminates the Basilisk II program.
 
-====Serial ports====
+----
+===Serial ports===
 
-Usage: <code>seriala <serial port description></code>
+Usage:
+ seriala <serial port description>
+ serialb <serial port description>
 
-This item describes the serial port to be used as Port A (Modem Port) by Basilisk II. If no "seriala" line is given, Basilisk II will try to automatically detect and use installed serial ports. The "serial port description" is a platform-dependant description of a serial port.
+The first item describes the serial port to be used as Port A (Modem Port) by Basilisk II and the second item describes the serial port to be used as Port B (Printer Port). If no "seriala" or "serialb" lines are given, Basilisk II will try to automatically detect and use installed serial ports. The "serial port description" is a platform-dependant description of a serial port.
 
-Unix:
+====Unix====
+
 Specify the device name of a serial port (e.g. "/dev/ttyS0") or a parallel "lp" port (e.g. "/dev/lp1"; this only works under Linux and FreeBSD). See below for more information about parallel ports.
 
 Parallel ports: If you select a parallel port it will look like a serial port to MacOS but Basilisk II will only allow data output and ignore baud rate settings etc. You should be able to get some printers to work with this method (provided that you have the right printer driver, like "Power Print" (see www.gdt.com)).
 
-serialb <serial port description>
+===Ethernet===
 
-This item describes the serial port to be used as Port B (Printer Port) by Basilisk II. If no "serialb" line is given, Basilisk II will try to automatically detect and use installed serial ports. The format of the "serial port description" is the same as that of the "seriala" option.
-
-
-ether <ethernet card description>
+Usage:
+ ether <ethernet card description>
 
 This item describes the Ethernet card to be used for Ethernet networking by Basilisk II. If no "ether" line is given, Ethernet networking is disabled (although the Ethernet driver of Basilisk II will behave like a "dummy" Ethernet card in this case). If you are using a Mac Classic ROM, Ethernet is not available and this setting is ignored. The "ethernet card description" is a platform-dependant description of an ethernet card.
 
 General note: To use TCP/IP from MacOS, you should assign a different IP address to the MacOS (entered into the MacOS TCP/IP (or MacTCP) control panel). Otherwise there will be confusion about which operating system will handle incoming packets.
 
-Linux:
+====Linux====
+
 The "ethernet card description" is the name of an Ethernet interface.
 There are two approaches to networking with Basilisk II:
 
