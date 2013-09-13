@@ -83,13 +83,14 @@ This item describes the type of video display to be used by default for Basilisk
 
 The "video mode" is one of the following:
 
+======Default======
 <code>win/<width>/<height></code>
 
 Color display in an X11 window of the given size. There are several resolutions and color depths available. The set of color depths depends on the capabilities of the X11 server, the operating system, and Basilisk II compile-time options, but 1 bit and the default depth of the X11 screen should always be available.
 
-<code>dga/<width>/<height></code>
+======if Basilisk II was configured with "--enable-xf86-dga"======
 
-(if Basilisk II was configured with "--enable-xf86-dga")
+<code>dga/<width>/<height></code>
 
 Full-screen display using the XFree86 DGA extension. The color depth (8/15/24 bit) depends on the depth of the underlying X11 screen.
 
@@ -97,9 +98,9 @@ Full-screen display using the XFree86 DGA extension. The color depth (8/15/24 bi
 
 "dga/0/0" means "complete screen".
 
-<code>dga/<frame buffer name></code>
+======if Basilisk II was configured with --enable-fbdev-dga======
 
-(if Basilisk II was configured with --enable-fbdev-dga)
+<code>dga/<frame buffer name></code>
 
 Full-screen display using the frame buffer device /dev/fb. The color depth (8/15/24 bit) depends on the depth of the underlying X11 screen.
 
@@ -109,8 +110,8 @@ The "frame buffer name" is looked up in the "fbdevices" file (whose path can be 
 
 The "video mode" is one of the following:
 <code>
-win/<width>/<height>
-win/<width>/<height>/<bits per pixel>
+ win/<width>/<height>
+ win/<width>/<height>/<bits per pixel>
 </code>
 
 A refreshed (and buffered) Quartz window:
