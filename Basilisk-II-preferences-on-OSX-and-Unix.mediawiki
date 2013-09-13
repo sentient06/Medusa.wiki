@@ -1,3 +1,5 @@
+__NOTOC__
+
 There is no updated information concerning the pure edition of the Basilisk Preferences. I'll copy here the information I got from Basilisk II's website and the source code. With time, I will slowly completing this list to have a convenient reference on this matter.
 
 ==Configuration==
