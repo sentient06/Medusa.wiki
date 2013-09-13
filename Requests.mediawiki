@@ -1,10 +1,15 @@
+'''Completed on v1.1.0a1:'''
 *<s>''Removal of Basilisk's invisible preferences file from the user's home directory (done)</s>''
-*Ability to detect current screen resolution (use in video settings)
-*Ability to drag&drop disk images into setting window
 *<s>''Possibility to accept .img and .dmg files as disk images (done)</s>''
-*''CPU types setting support (done. but something is buggy...)''
-*Keyboard layout setting support
-*Network settings support
 *''<s>JIT compilation option</s> (done)''
 *''<s>New icon</s> (done)''
+'''Still in progress:'''
+*''CPU types setting support (done. but something is buggy...)''
+'''Maybe next version:'''
+*Network settings support
+*Keyboard layout setting support
+*Ability to detect current screen resolution (use in video settings)
+*Ability to drag&drop disk images into setting window
+*Ability to reorder disks using drag&drop
+'''Not being developed:'''
 *<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
