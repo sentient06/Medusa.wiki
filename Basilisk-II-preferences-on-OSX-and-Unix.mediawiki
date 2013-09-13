@@ -73,7 +73,7 @@ The "SCSI target" has the format "<id>/<lun>" (e.g. "2/0").
 
 Usage: <code>screen <video mode></code>
 
-This item describes the type of video display to be used by default for Basilisk II. If you are using a Mac Classic ROM, the display is always 1-bit 512x342 and this item is ignored. The format of the "video mode" is platform specific.
+This item describes the type of video display to be used by default for Basilisk II. If you are using a '''Mac Classic ROM''', the display is always '''1-bit 512x342''' and this item is ignored. The format of the "video mode" is platform specific.
 
 =====Unix=====
 
