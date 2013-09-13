@@ -44,6 +44,7 @@ Usage: <code>cdrom <CD-ROM drive description></code>
 This item describes one CD-ROM drive to be used by Basilisk II. There can be multiple "cdrom" lines in the preferences file. If no "cdrom" line is given, Basilisk II will try to automatically detect and use installed CD-ROM drives. The format of the "CD-ROM drive description" is the same as that of "disk" lines.
 
 ====Shared folder====
+
 Usage: <code>extfs <direcory path></code>
 
 This item specifies the root directory for the "Host Directory Tree" file system (the "Unix/BeOS/Amiga/..." icon on the Finder desktop).
@@ -51,7 +52,9 @@ All objects contained in that directory are accessible by Mac applications.
 
 This feature is only available when File System Manager V1.2 or later is installed on the Mac side. FSM 1.2 is built-in beginning with MacOS 7.6 and can be installed as a system extension (downloadable from Apple, look for the FSM SDK in the developer section) for earlier MacOS versions.
 
-====scsi0 <SCSI target> ... scsi6 <SCSI target>====
+====SCSI====
+
+Usage: <code>scsi0 <SCSI target> ... scsi6 <SCSI target></code>
 
 These items describe the SCSI target to be used for a given Mac SCSI ID by Basilisk II. Basilisk II emulates the old SCSI Manager and allows to assign a different SCSI target (they don't even have to be on the same SCSI bus) for each SCSI ID (0..6) as seen by the MacOS. "scsi0" describes the target for ID 0, "scsi1" the target for ID 1 etc.
 The format of the "SCSI target" is platform specific.
@@ -64,7 +67,9 @@ The "SCSI target" has to be the name of a device that complies to the Generic SC
 
 The "SCSI target" has the format "<id>/<lun>" (e.g. "2/0").
 
-====screen <video mode>====
+====Screen====
+
+Usage: <code>screen <video mode></code>
 
 This item describes the type of video display to be used by default for Basilisk II. If you are using a Mac Classic ROM, the display is always 1-bit 512x342 and this item is ignored. The format of the "video mode" is platform specific.
 
