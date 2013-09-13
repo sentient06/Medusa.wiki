@@ -1,7 +1,7 @@
-*''Removal of invisible preferences file form the user's home directory (in development)''
+*<s>''Removal of Basilisk's invisible preferences file from the user's home directory (done)</s>''
 *Ability to detect current screen resolution (use in video settings)
 *Ability to drag&drop disk images into setting window
-*''Possibility to accept .img and .dmg files as disk images (in development)''
+*<s>''Possibility to accept .img and .dmg files as disk images (done)</s>''
 *CPU types setting support
 *Keyboard layout setting support
 *Network settings support
