@@ -3,7 +3,7 @@ There is no updated information concerning the pure edition of the Basilisk Pref
 ==Configuration==
 
 ===General rules===
-Basilisk II is configured via the preferences file, which is a text file usually stored in the home directory of the user as so: `~/.basilisk_ii_prefs`.
+Basilisk II is configured via the preferences file, which is a text file usually stored in the home directory of the user as so: <code>~/.basilisk_ii_prefs</code>.
 
 If no preferences file is present, Basilisk II will create one with the default settings upon startup.
 
