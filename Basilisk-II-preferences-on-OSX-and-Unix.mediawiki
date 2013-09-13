@@ -109,18 +109,16 @@ The "frame buffer name" is looked up in the "fbdevices" file (whose path can be 
 =====Mac OS X=====
 
 The "video mode" is one of the following:
-<code>
+
  win/<width>/<height>
  win/<width>/<height>/<bits per pixel>
-</code>
 
 A refreshed (and buffered) Quartz window:
-<code>
-full/<width>/<height>
-full/<width>/<height>/<bits per pixel>
-</code>
 
-A CGDirectDisplay full screen mode. <bits> can currently be 8, 16 or 32.
+ full/<width>/<height>
+ full/<width>/<height>/<bits per pixel>
+
+A CGDirectDisplay full screen mode. "bits" can currently be 8, 16 or 32.
 
 If not specified, the default is 32. There is currently no way to switch between the Mac OS X and Basilisk II display, but Apple-Option-Escape instantly and safely terminates the Basilisk II program.
 
