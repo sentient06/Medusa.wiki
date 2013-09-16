@@ -4,13 +4,13 @@
 *''<s>New icon</s> (done)''
 '''Completed on v1.1.0a2:'''
 *''<s>Change VM's icon to reflect the status (missing disk, ROM, etc)</s> (done)''
-'''Still in progress:'''
 *''<s>JIT compilation option</s> (done, buggy)''
-*''CPU types setting support (done. but something is buggy...)''
+'''Still in progress:'''
+*''CPU types setting support (done. need to test)''
 *''Re-factor assets window (in progress)''
-*Remove ROM and Drives managers
-'''Maybe next version:'''
 *Network settings support
+*''Remove ROM and Drives managers (in progress)''
+'''Maybe next version:'''
 *Keyboard layout setting support
 *Ability to detect current screen resolution (use in video settings)
 *Ability to drag&drop disk images into setting window
