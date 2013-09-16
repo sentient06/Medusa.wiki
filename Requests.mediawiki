@@ -4,7 +4,7 @@
 *''<s>New icon</s> (done)''
 '''Completed on v1.1.0a2:'''
 *''<s>Change VM's icon to reflect the status (missing disk, ROM, etc)</s> (done)''
-*''<s>JIT compilation option</s> (done, buggy)''
+*''<s>JIT compilation option</s> (done)''
 '''Still in progress:'''
 *''CPU types setting support (done. need to test)''
 *''Re-factor assets window (in progress)''
