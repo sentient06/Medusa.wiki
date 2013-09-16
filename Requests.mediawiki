@@ -10,10 +10,11 @@
 *''Re-factor assets window (in progress)''
 *Network settings support
 *''Remove ROM and Drives managers (in progress)''
+*Ability to drag&drop disk images into setting window
+*Re-factor assets window
 '''Maybe next version:'''
 *Keyboard layout setting support
 *Ability to detect current screen resolution (use in video settings)
-*Ability to drag&drop disk images into setting window
 *Ability to reorder disks using drag&drop
 '''Not being developed:'''
 *<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
