@@ -6,7 +6,7 @@
 *''<s>Change VM's icon to reflect the status (missing disk, ROM, etc)</s> (done)''
 *''<s>JIT compilation option</s> (done)''
 '''Still in progress:'''
-*''CPU types setting support (done. need to test)''
+*''<s>CPU types setting support</s> (done. need to test)''
 *''Re-factor assets window (in progress)''
 *Network settings support
 *''Remove ROM and Drives managers (in progress)''
