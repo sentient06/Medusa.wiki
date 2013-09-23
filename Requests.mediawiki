@@ -9,7 +9,7 @@
 *''<s>CPU types setting support</s> (done. need to test)''
 *''Re-factor assets window (in progress)''
 *Network settings support
-*''Remove ROM and Drives managers (in progress)''
+*''<s>Remove ROM and Drives managers</s> (done)''
 *Ability to drag&drop disk images into setting window
 *''Re-factor assets window (in progress)''
 '''Maybe next version:'''
