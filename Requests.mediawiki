@@ -5,15 +5,17 @@
 '''Completed on v1.1.0a2:'''
 *''<s>Change VM's icon to reflect the status (missing disk, ROM, etc)</s> (done)''
 *''<s>JIT compilation option</s> (done)''
-'''Still in progress:'''
-*''<s>CPU types setting support</s> (done. need to test)''
-*''Re-factor assets window (in progress)''
-*Network settings support
+'''Completed on v1.1.0a3:'''
+*''<s>CPU types setting support</s> (done)''
 *''<s>Remove ROM and Drives managers</s> (done)''
+'''Still in progress:'''
+*''Re-factor assets window (in progress)''
+*''Download emulators to Application Support folder (in progress)''
 *Ability to drag&drop disk images into setting window
+*Ability to reorder disks using drag&drop
+*Network settings support
 '''Maybe next version:'''
 *Keyboard layout setting support
 *Ability to detect current screen resolution (use in video settings)
-*Ability to reorder disks using drag&drop
 '''Not being developed:'''
 *<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
