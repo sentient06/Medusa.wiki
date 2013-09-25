@@ -11,7 +11,7 @@
 '''Still in progress (v1.1.0a4):'''
 *''<s>Ability to reorder disks using drag&drop</s> (done)''
 *''Re-factor assets window (in progress)''
-*Ability to drag&drop disk images into setting window
+*''Ability to drag&drop disk images into setting window (in progress)''
 '''Next build:'''
 *''Download emulators to Application Support folder (in progress)''
 '''Maybe next build:'''
