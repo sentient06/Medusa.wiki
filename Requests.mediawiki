@@ -16,6 +16,7 @@
 *''Download emulators to Application Support folder (in progress)''
 '''Maybe next build:'''
 *Network settings support
+*More video settings (dynamic frame-skip, etc)
 '''Maybe next version:'''
 *Keyboard layout setting support
 *Ability to detect current screen resolution (use in video settings)
