@@ -21,5 +21,9 @@
 '''Maybe next version:'''
 *Keyboard layout setting support
 *Ability to detect current screen resolution (use in video settings)
+'''Under the hood changes:'''
+*''<s>Ability to recognise a bigger number of ROM images (including PPC)</s> (done in builds 2 and 3, refer to Mac ROMan)''
+*Rename coredata entities to avoid confusion
+*''<s>Re-factor "drop views" ugly workarounds</s> (done in build 4)''
 '''Not being developed:'''
 *<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
