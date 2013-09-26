@@ -10,7 +10,7 @@
 *''<s>Remove ROM and Drives managers</s> (done)''
 '''Completed on v1.1.0a4:'''
 *''<s>Ability to reorder disks using drag&drop</s> (done)''
-*''<s>Re-factor assets window</s> (done, but requires some testing and polishing)''
+*''<s>Re-factor assets window</s> (done)''
 *''<s>Ability to drag&drop disk images into setting window</s> (done)''
 '''Still in progress (v1.1.0a5):'''
 *''Download emulators to Application Support folder (in progress)''
