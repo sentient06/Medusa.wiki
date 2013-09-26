@@ -13,11 +13,10 @@
 *''<s>Re-factor assets window</s> (done)''
 *''<s>Ability to drag&drop disk images into setting window</s> (done)''
 '''Still in progress (v1.1.0a5):'''
+*Network settings support
+*''<s>More video settings (dynamic frame-skip, etc)</s> (done)''
 *''Launch emulators from Application Support folder (in progress)''
 *''Download emulators to Application Support folder (in progress)''
-'''Maybe next build:'''
-*Network settings support
-*More video settings (dynamic frame-skip, etc)
 '''Maybe next version:'''
 *Keyboard layout setting support
 *Ability to detect current screen resolution (use in video settings)
