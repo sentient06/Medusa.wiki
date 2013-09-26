@@ -13,6 +13,7 @@
 *''<s>Re-factor assets window</s> (done)''
 *''<s>Ability to drag&drop disk images into setting window</s> (done)''
 '''Still in progress (v1.1.0a5):'''
+*''Launch emulators from Application Support folder (in progress)''
 *''Download emulators to Application Support folder (in progress)''
 '''Maybe next build:'''
 *Network settings support
