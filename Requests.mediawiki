@@ -22,6 +22,12 @@
 *Ability to detect current screen resolution (use in video settings)
 '''Under the hood changes:'''
 *''<s>Ability to recognise a bigger number of ROM images (including PPC)</s> (done in builds 2 and 3, refer to Mac ROMan)''
+*Test launching emulator method:
+**''Separate class, different thread (leaks memory!)''
+**''Grand Central Dispatch (favourite candidate)''
+**''Simple NSTask (hangs application)''
+**''Within bundle (in use) (too messy, aborting)''
+**''Within App Support directory (testing)''
 *Rename coredata entities to avoid confusion (DriveModel vs DrivesModel! Ouch!)
 *''<s>Re-factor "drop views" ugly workarounds</s> (done in build 4)''
 '''Not being developed:'''
