@@ -28,7 +28,7 @@
 **''Simple NSTask (hangs application)''
 **''Within bundle (in use) (too messy, aborting)''
 **''Within App Support directory (testing)''
-*Rename coredata entities to avoid confusion (DriveModel vs DrivesModel! Ouch!)
+*''<s>Rename coredata entities to avoid confusion (DriveModel vs DrivesModel! Ouch!)</s> (done in build 5)''
 *''<s>Re-factor "drop views" ugly workarounds</s> (done in build 4)''
 '''Not being developed:'''
 *<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
