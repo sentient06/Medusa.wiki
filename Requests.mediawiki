@@ -31,5 +31,7 @@
 *''<s>Rename coredata entities to avoid confusion (DriveModel vs DrivesModel! Ouch!)</s> (done in build 5)''
 *''<s>Re-factor "drop views" ugly workarounds</s> (done in build 4)''
 *''<s>Improve delete action to ask confirmation and delete preferences file</s> (done in build 5)''
+*''<s>Fix issue that allows duplicated vm's settings window</s> (done in build 5)''
+*''<s>Fix issue that allows an empty vm's settings window if machine is deleted</s> (done in build 5)''
 '''Not being developed:'''
 *<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
