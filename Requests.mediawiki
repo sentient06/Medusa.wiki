@@ -15,7 +15,7 @@
 '''Still in progress (v1.1.0a5):'''
 *Network settings support
 *''<s>More video settings (dynamic frame-skip, etc)</s> (done)''
-*''Launch emulators from Application Support folder (in progress, already detecting)''
+*''<s>Launch emulators from Application Support folder</s> (done)''
 *''Download emulators to Application Support folder (in progress)''
 '''Maybe next version:'''
 *Keyboard layout setting support
