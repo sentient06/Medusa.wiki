@@ -13,7 +13,7 @@
 *''<s>Re-factor assets window</s> (done)''
 *''<s>Ability to drag&drop disk images into setting window</s> (done)''
 '''Still in progress (v1.1.0a5):'''
-*Network settings support
+*''<s>Network settings support</s> (done, tests required)''
 *''<s>More video settings (dynamic frame-skip, etc)</s> (done)''
 *''<s>Launch emulators from Application Support folder</s> (done)''
 *''Download emulators to Application Support folder (in progress)''
