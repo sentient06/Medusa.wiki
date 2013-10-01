@@ -26,6 +26,10 @@ Specifies the Macintosh model ID that Basilisk II should report to MacOS.
 The default is "5" which corresponds to a Mac IIci. If you want to run MacOS 8, you have to set this to "14" (Quadra 900). Other values are not officially supported and may result in crashes. MacOS versions earlier
 than 7.5 may only run with the Model ID set to "5". If you are using a Mac Classic ROM, the model is always "Mac Classic" and this setting is ignored.
 
+The model id is based on Apple's "Gestalt selectors". The value Basilisk understands is the Gestalt Model ID minus 6. More information is available here:
+
+[[http://support.apple.com/kb/TA47453?viewlocale=en_US&locale=en_US]]
+
 ----
 ===Rom file===
 
