@@ -17,6 +17,16 @@ The preferences file is a text file editable with any text editor.
 Each line in this file has the format "keyword value" and describes one preferences item. For each keyword, the meaning of the "value" string may vary across platforms. The following keywords exist:
 
 ----
+===CPU===
+
+Usage:
+ cpu <cpu number>
+
+It is the processor type to be used, where 0 = 68000, 1 = 68010, 2 = 68020, 3 = 68030 and 4 = 68040.
+
+Default value is 3.
+
+----
 ===Model===
 
 Usage:
