@@ -18,8 +18,11 @@
 *''<s>Launch emulators from elsewhere</s> (done)''
 *''<s>Scan for Basilisk II emulators in Application Support folder</s> (done)''
 *''<s>Differentiate between "maintained" and "not maintained" versions of Basilisk II</s> (done)''
-'''Still in progress (v1.1.0a6):'''
-*''Download emulators to Application Support folder (in progress)''
+'''Completed on v1.1.0a6:'''
+*''<s>Download emulators to Application Support folder</s> (done)''
+'''Maybe next version:'''
+'''Still in progress (v1.1.0a7):'''
+*''Medusa's Help (in progress)''
 '''Maybe next version:'''
 *Keyboard layout setting support
 *Ability to detect current screen resolution (use in video settings)
