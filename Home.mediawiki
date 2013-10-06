@@ -1,3 +1,5 @@
+__NOTOC__
+
 ==Introduction==
 Medusa is an open-source cocoa application designed for Mac OS X 10.6, 10.7 and 10.8. It's main goal is to make it easy and intuitive to use the Basilisk II emulator in these environments.
 
