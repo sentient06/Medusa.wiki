@@ -57,3 +57,100 @@ Default values for preferences items
 	PrefsAddBool("jit68k", false);
 
 	PrefsAddInt32("keyboardtype", 5);
+
+----
+
+Unix options:
+  --display STRING
+    X display to use
+
+General options:
+  --disk STRING
+    device/file name of Mac volume [default=none]
+  --floppy STRING
+    device/file name of Mac floppy drive [default=none]
+  --cdrom STRING
+    device/file names of Mac CD-ROM drive [default=none]
+  --extfs STRING
+    root path of ExtFS [default=/]
+  --scsi0 STRING
+    SCSI target for Mac SCSI ID 0 [default=none]
+  --scsi1 STRING
+    SCSI target for Mac SCSI ID 1 [default=none]
+  --scsi2 STRING
+    SCSI target for Mac SCSI ID 2 [default=none]
+  --scsi3 STRING
+    SCSI target for Mac SCSI ID 3 [default=none]
+  --scsi4 STRING
+    SCSI target for Mac SCSI ID 4 [default=none]
+  --scsi5 STRING
+    SCSI target for Mac SCSI ID 5 [default=none]
+  --scsi6 STRING
+    SCSI target for Mac SCSI ID 6 [default=none]
+  --screen STRING
+    video mode [default=none]
+  --windowmodes NUMBER
+    bitmap of allowed window video modes [default=0]
+  --screenmodes NUMBER
+    bitmap of allowed fullscreen video modes [default=0]
+  --seriala STRING
+    device name of Mac serial port A [default=/dev/cu.Bluetooth-Modem]
+  --serialb STRING
+    device name of Mac serial port B [default=/dev/null]
+  --rom STRING
+    path of ROM file [default=none]
+  --bootdrive NUMBER
+    boot drive number [default=0]
+  --bootdriver NUMBER
+    boot driver number [default=0]
+  --ramsize NUMBER
+    size of Mac RAM in bytes [default=16777216]
+  --frameskip NUMBER
+    number of frames to skip in refreshed video modes [default=8]
+  --gfxaccel BOOL
+    turn on QuickDraw acceleration [default=true]
+  --nocdrom BOOL
+    don't install CD-ROM driver [default=false]
+  --nonet BOOL
+    don't use Ethernet [default=false]
+  --nosound BOOL
+    don't enable sound output [default=false]
+  --nogui BOOL
+    disable GUI [default=false]
+  --noclipconversion BOOL
+    don't convert clipboard contents [default=false]
+  --ignoresegv BOOL
+    ignore illegal memory accesses [default=false]
+  --ignoreillegal BOOL
+    ignore illegal instructions [default=false]
+  --jit BOOL
+    enable JIT compiler [default=true]
+  --jit68k BOOL
+    enable 68k DR emulator [default=false]
+  --keyboardtype NUMBER
+    hardware keyboard type [default=5]
+
+Platform-specific options:
+  --ether STRING
+    device name of Mac ethernet adapter [default=none]
+  --etherconfig STRING
+    path of network config script [default=none]
+  --keycodes BOOL
+    use keycodes rather than keysyms to decode keyboard [default=false]
+  --keycodefile STRING
+    path of keycode translation file [default=none]
+  --mousewheelmode NUMBER
+    mouse wheel support mode (0=page up/down, 1=cursor up/down) [default=1]
+  --mousewheellines NUMBER
+    number of lines to scroll in mouse wheel mode 1 [default=3]
+  --dsp STRING
+    audio output (dsp) device name [default=/dev/dsp]
+  --mixer STRING
+    audio mixer device name [default=/dev/mixer]
+  --ignoresegv BOOL
+    ignore illegal memory accesses [default=false]
+  --idlewait BOOL
+    sleep when idle [default=true]
+
+Boolean options are specified as '--OPTION true|on|yes' or
+'--OPTION false|off|no'.
