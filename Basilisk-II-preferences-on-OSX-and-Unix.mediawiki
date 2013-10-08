@@ -246,6 +246,14 @@ consult these pages:
 [[http://utopia.knoware.nl/users/eprebel/Macintosh/InternationalKeyboards/index.html]]
 [[http://utopia.knoware.nl/users/eprebel/Macintosh/Keyboards/]]
 
+The codes in these pages are Apple's "Standard Resource Types".
+There are two "Reserved Resource Type Names":
+
+*'KCAP' is the "Physical layout of keyboard" (used by Key Caps DA)
+*'KCHR' is the "ASCII mapping" (software)
+
+Basilisk's keyboard layout is the KCAP value.
+
 ----
 ==Negatives==
 
