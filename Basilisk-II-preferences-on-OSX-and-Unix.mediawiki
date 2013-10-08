@@ -240,7 +240,10 @@ Usage:
 Specifies the keyboard type that BasiliskII should report to the MacOS.
 The default is "5" which is a "Apple Extended Keyboard II (ISO)", but many other numbers are understood by most versions of the MacOS (e.g. 11 is a "Macintosh Plus Keyboard with keypad", 13 is a "Apple PowerBook Keyboard (ISO)" )
 
-For additional information, consult the source.
+For additional information, <s>consult the source</s> (which has absolutely nothing about this)
+consult this page:
+
+[[http://utopia.knoware.nl/users/eprebel/Macintosh/Keyboards/]]
 
 ----
 ==Negatives==
