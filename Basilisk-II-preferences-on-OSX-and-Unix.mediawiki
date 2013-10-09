@@ -354,15 +354,3 @@ Usage:
  nogui <"true" or "false">
 
 Set this to "true" to disable the GUI preferences editor and GUI error alerts. All errors will then be reported to stdout. The default is "false".
-
-==Missing settings==
-
-Here is a list of mysterious settings found in the Basilisk II source code. I hope to address their meaning soon enough.
-
-Probably old settings used in BeOS:
-
- {"windowmodes", TYPE_INT32, false,  "bitmap of allowed window video modes"}
- {"screenmodes", TYPE_INT32, false,  "bitmap of allowed fullscreen video modes"}
-
-In sheepshaver's code I found this comment:
-  // Look-up priorities are: "screen", "screenmodes", "windowmodes".
