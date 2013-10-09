@@ -1,5 +1,3 @@
-NOTOC
-
 There is no updated information concerning the pure edition of the Basilisk Preferences. I'll copy here the information I got from Basilisk II's website and the source code. With time, I will slowly completing this list to have a convenient reference on this matter.
 
 =Configuration=
@@ -356,3 +354,16 @@ Usage:
  nogui <"true" or "false">
 
 Set this to "true" to disable the GUI preferences editor and GUI error alerts. All errors will then be reported to stdout. The default is "false".
+
+==Missing settings==
+
+Here is a list of mysterious settings found in the Basilisk II source code. I hope to address their meaning soon enough.
+
+    {"windowmodes", TYPE_INT32, false,  "bitmap of allowed window video modes"}
+    {"screenmodes", TYPE_INT32, false,  "bitmap of allowed fullscreen video modes"}
+    ! static
+    {"gfxaccel", TYPE_BOOLEAN, false,   "turn on QuickDraw acceleration"}
+    {"nonet", TYPE_BOOLEAN, false,      "don't use Ethernet"}
+    {"noclipconversion", TYPE_BOOLEAN, false, "don't convert clipboard contents"}
+    {"ignoreillegal", TYPE_BOOLEAN, false, "ignore illegal instructions"}
+    {"jit68k", TYPE_BOOLEAN, false,     "enable 68k DR emulator"}
