@@ -286,181 +286,71 @@ Set this to "true" to disable the GUI preferences editor and GUI error alerts. A
 
 ==Unix==
 
- (Not formatted yet...)
+ (Editing...)
 
-keycodes <"true" or "false">
-keycodefile <keycodes file path>
+Usage:
+ keycodes <"true" or "false">
+ keycodefile <keycodes file path>
 
-By default, the X11 event handler in Basilisk II uses KeySyms to
-translate keyboard event to Mac keycodes. While this method is very
-compatible and ought to work with all X servers, it only works well
-if your keyboard has a US layout. If you set "keycodes" to "true",
-Basilisk II will use raw keycodes instead of KeySyms. The keycode
-depends only on the physical location of a key on the keyboard and
-not on the selected keymap. Unfortunately it depends on the X server
-being used and possibly also on the type of keyboard attached. So
-Basilisk II needs a table to translate X keycodes to Mac keycodes.
-This table is read by default from /usr/local/share/BasiliskII/keycodes
-unless you specify a different file with the "keycodefile" item.
-A sample keycode file is included with Basilisk II.
+By default, the X11 event handler in Basilisk II uses KeySyms to translate keyboard event to Mac keycodes. While this method is very compatible and ought to work with all X servers, it only works well if your keyboard has a US layout. If you set "keycodes" to "true", Basilisk II will use raw keycodes instead of KeySyms. The keycode depends only on the physical location of a key on the keyboard and not on the selected keymap. Unfortunately it depends on the X server being used and possibly also on the type of keyboard attached. So Basilisk II needs a table to translate X keycodes to Mac keycodes.
 
-fbdevicefile <fbdevices file path>
+This table is read by default from /usr/local/share/BasiliskII/keycodes unless you specify a different file with the "keycodefile" item. A sample keycode file is included with Basilisk II.
 
-This option specifies the file that contains frame buffer device
-specifications for the fbdev-DGA video mode (when Basilisk II was
-configured with --enable-fbdev-dga). The default location of the file
-is /usr/local/share/BasiliskII/fbdevices. A sample file is included
-with Basilisk II.
+Usage:
+ fbdevicefile <fbdevices file path>
 
-mousewheelmode <mode>
+This option specifies the file that contains frame buffer device specifications for the fbdev-DGA video mode (when Basilisk II was configured with --enable-fbdev-dga). The default location of the file is <code>/usr/local/share/BasiliskII/fbdevices</code>. A sample file is included with Basilisk II.
 
-If you have a mouse with a wheel, this option specifies whether moving
-the wheel will be reported to the MacOS as "Page up/down" (mode 0) or
-"Cursor up/down" (mode 1) keys.
+Usage:
+ mousewheelmode <mode>
 
-mousewheellines <number of lines>
+If you have a mouse with a wheel, this option specifies whether moving the wheel will be reported to the MacOS as "Page up/down" (mode 0) or "Cursor up/down" (mode 1) keys.
 
-If "mousewheelmode" is set to mode 1 (Cursor up/down), this option sets
-the number of key events sent to MacOS for each wheel movement (the
-number of lines to scroll).
+Usage:
+ mousewheellines <number of lines>
 
-ignoresegv <"true" or "false">
+If "mousewheelmode" is set to mode 1 (Cursor up/down), this option sets the number of key events sent to MacOS for each wheel movement (the number of lines to scroll).
 
-Set this to "true" to ignore illegal memory accesses. The default
-is "false". This feature is only implemented on the following
-platforms: Linux/x86, Linux/ppc, Darwin/ppc.
+Usage:
+ ignoresegv <"true" or "false">
 
-dsp <device name>
-mixer <device name>
+Set this to "true" to ignore illegal memory accesses. The default is "false". This feature is only implemented on the following platforms: Linux/x86, Linux/ppc, Darwin/ppc.
 
-Under Linux and FreeBSD, this specifies the devices to be used for sound
-output and volume control, respectively. The defaults are "/dev/dsp" and
-"/dev/mixer".
+Usage:
+ dsp <device name>
+ mixer <device name>
 
+Under Linux and FreeBSD, this specifies the devices to be used for sound output and volume control, respectively. The defaults are "/dev/dsp" and "/dev/mixer".
 
-JIT-specific configuration
---------------------------
+==JIT-specific configuration==
 
-A Just-In-Time (JIT) translation engine is available for x86. This is
-aimed at translating 68040 instructions to native equivalent code
-sequences, thus providing faster emulation speeds.
+A Just-In-Time (JIT) translation engine is available for x86. This is aimed at translating 68040 instructions to native equivalent code sequences, thus providing faster emulation speeds.
 
-jit <"true" or "false">
+Usage:
+ jit <"true" or "false">
 
-Set this to "true" to enable the JIT compiler. Default value is
-"true" if the JIT compiler was compiled in. Besides, this is
-effective only if Basilisk II is configured to emulate a 68040.
+Set this to "true" to enable the JIT compiler. Default value is "true" if the JIT compiler was compiled in. Besides, this is effective only if Basilisk II is configured to emulate a 68040.
 
-jitfpu <"true" or "false">
+Usage:
+ jitfpu <"true" or "false">
 
-Set this to "true" to enable translation of floating-point (FPU)
-instructions. Default is "true".
+Set this to "true" to enable translation of floating-point (FPU) instructions. Default is "true".
 
-jitcachesize <size>
+Usage:
+ jitcachesize <size>
 
-Allocate "size" kilobytes of RAM for the translation cache. The
-value given will be rounded down to the nearest multiple of a page
-size. Minimal value is "2048" (2MB). Default value is "8192" (8MB).
+Allocate "size" kilobytes of RAM for the translation cache. The value given will be rounded down to the nearest multiple of a page size. Minimal value is "2048" (2MB). Default value is "8192" (8MB).
 
-jitlazyflush <"true" or "false">
+Usage:
+ jitlazyflush <"true" or "false">
 
-Set this to "true" to enable lazy invalidation of the translation
-cache. This is always recommended as it usually makes the system
-more responsive and faster, especially while running MacOS
-8.X. Default value is "true".
+Set this to "true" to enable lazy invalidation of the translation cache. This is always recommended as it usually makes the system more responsive and faster, especially while running MacOS 8.X. Default value is "true".
 
-jitdebug <"true" or "false">
+Usage:
+ jitdebug <"true" or "false">
 
-Set this to "true" to enable the JIT debugger. This requires a
-build of Basilisk II with the cxmon debugger. Default is "false".
+Set this to "true" to enable the JIT debugger. This requires a build of Basilisk II with the cxmon debugger. Default is "false".
 
-
-Usage
------
-
-Quitting:
-The right way to quit Basilisk II is to select the "Shut Down" menu item
-from the Finder's "Special" menu. You should not kill it from the shell
-unless it hangs. Under Unix, pressing "Esc" while holding the Ctrl key will
-also quit Basilisk II (in case you are using it in DGA mode and it crashed).
-Under Windows, try Alt-F4 (or Control-Alt-Del to log off and back on again
-if it crashes really badly).
-
-Suspending:
-The Unix version of Basilisk II can be suspended while running in DGA mode
-by pressing "Tab" while holding the Ctrl key. Pressing "Space" in the
-"suspended" window will resume the emulation. Under BeOS, switching to
-a different Workspace when BasiliskII is in full-screen mode will also
-suspend the emulation.
-
-Keyboard:
-On PC-style keyboards, "Alt" is the Mac "Command" key, while the "Windows"
-key is the Mac "Option" key.
-
-Mouse:
-Under Unix, pressing Ctrl-F5 while the Basilisk II window is active will
-grab the mouse. This is needed for compatibility with some MacOS programs,
-especially games such as flight simulators. Press Ctrl-F5 again to return
-to normal mouse operation.
-
-Floppy:
-Basilisk II can only handle 1.44MB MFM floppies. Depending on your platform,
-floppy disk changes might not be detected automatically. Under Unix, press
-Ctrl-F1 to mount a floppy. Under BeOS, select the appropriate "Mount" menu
-item or press Ctrl-F1 to mount a floppy. Under Windows, press Ctrl-Shift-F11.
-
-HFS partitions:
-Having HFS partitions mounted for read-write access under Basilisk II while
-they are also mounted on the host OS will most likely result in volume
-corruption and data loss. Unmount your HFS volumes before starting
-Basilisk II.
-
-ZIP drives:
-Iomega ZIP disks can be mounted either with the "disk" prefs item or (on
-platforms that support the SCSI Manager emulation of Basilisk II) by
-installing the IomegaWare on the Mac side. Do not use both ways
-simultaneously!
-
-Hardfiles:
-In addition to plain images of HFS volumes, Basilisk II can also handle
-some types of Mac "disk image" files, as long as they are uncompressed
-and unencoded.
-
-Mac Classic emulation:
-Sound output and Ethernet are not supported if you are using a Mac Classic
-ROM. Also, the video display is fixed to 512x342 in monochrome. The AmigaOS
-and BeOS/PPC versions of Basilisk II cannot do Mac Classic emulation.
-
-Video resolution switching:
-Run-time switching of video resolutions requires the Display Manager. This
-is included in MacOS versions 7.6 and above, and available as a system
-extension for earlier MacOS versions as a free download from ftp.apple.com
-(look for "Display Software 2.x"). Click on "Options..." in the "Monitors"
-control panel to select the resolution.
-
-Sound output:
-Sound output under Basilisk II requires Sound Manager 3.0 or later. This
-is included in MacOS versions 7.5 and above, and available as a system
-extension for earlier MacOS versions as a free download from ftp.apple.com.
-Sample rate, bit resolution and mono/stereo can be selected in the Sound
-control panel (section "Sound Out").
-
-Ethernet:
-Basilisk II supports all Ethernet protocols. Running a protocol under
-Basilisk II that already runs within the host operating system on the same
-network card (e.g. running MacTCP under Basilisk II on a BeOS machine) may
-or may not work (generally, it should work, but some specific things like
-"ping" may not). If you have problems with FTP, try setting the FTP client
-to passive mode.
-
-LocalTalk:
-LocalTalk is not supported by Basilisk II. There is no way of getting
-LocalTalk to work with the serial drivers of Basilisk II. Any attempt to
-activate LocalTalk will either result in a crash or revert to Ethernet.
-
-Serial:
-You can use the serial ports in Basilisk II to connect to the Internet
-with a modem and the "MacPPP" or "Open Transport/PPP" software.
 
     drives [Drives]
     
