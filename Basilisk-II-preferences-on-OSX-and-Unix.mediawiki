@@ -1,4 +1,4 @@
-__NOTOC__
+NOTOC
 
 There is no updated information concerning the pure edition of the Basilisk Preferences. I'll copy here the information I got from Basilisk II's website and the source code. With time, I will slowly completing this list to have a convenient reference on this matter.
 
@@ -51,6 +51,8 @@ This item specifies the file name of the Mac ROM file to be used by Basilisk II.
 ----
 ====Memory====
 
+=====RAM=====
+
 Usage:
  ramsize <bytes>
 
@@ -59,6 +61,13 @@ Allocate "bytes" bytes of RAM for MacOS system and application memory.
 The value given will be rounded down to the nearest multiple of 1MB.
 
 If you are using a '''Mac Classic ROM''', the maximum available value is 4MB and higher values will be ignored. The default is 8MB.
+
+=====Illegal Memory Access=====
+
+Usage:
+ ignoresegv <"true" or "false">
+
+Set this to "true" to ignore illegal memory accesses. The default is "false". This feature is only implemented on the following platforms: Linux/x86, Linux/ppc, Darwin/ppc.
 
 ----
 ===Disks===
@@ -157,7 +166,9 @@ The "SCSI target" has to be the name of a device that complies to the Generic SC
 The "SCSI target" has the format <code><id>/<lun></code> (i.e. "2/0").
 
 ----
-===Screen===
+===Display settings===
+
+====Screen====
 
 Usage:
  screen <video mode>
@@ -210,13 +221,21 @@ The "video mode" is one of the following:
 
 Update: <code>full</code> will not work. No idea where it comes from. Use <code>dga</code> instead.
 
-===Frame skip===
+====Frame skipping====
 
 Usage:
  frameskip <frames to skip>
 
 For refreshed graphics modes (usually window modes), this specifies how many frames to skip after drawing one frame. Higher values make the video display more responsive but require more processing power.
 The default is "8". Under Unix/X11, a value of "0" selects a "dynamic" update mode that cuts the display into rectangles and updates each rectangle individually, depending on display changes.
+
+
+====Frame buffer====
+
+Usage:
+ fbdevicefile <fbdevices file path>
+
+This option specifies the file that contains frame buffer device specifications for the fbdev-DGA video mode (when Basilisk II was configured with --enable-fbdev-dga). The default location of the file is <code>/usr/local/share/BasiliskII/fbdevices</code>. A sample file is included with Basilisk II.
 
 ----
 ===Serial ports===
@@ -234,7 +253,9 @@ Specify the device name of a serial port (e.g. "/dev/ttyS0") or a parallel "lp" 
 Parallel ports: If you select a parallel port it will look like a serial port to MacOS but Basilisk II will only allow data output and ignore baud rate settings etc. You should be able to get some printers to work with this method (provided that you have the right printer driver, like "Power Print" (see www.gdt.com)).
 
 ----
-===Keyboards===
+===Keyboards and mouse===
+
+====Keyboard type (physical layout)====
 
 Usage:
  keyboardtype <keyboard-id>
@@ -255,6 +276,41 @@ There are two "Reserved Resource Type Names":
 *'KCHR' is the "ASCII mapping" (software)
 
 Basilisk's keyboard layout is the KCAP value.
+
+====Keycodes====
+
+Usage:
+ keycodes <"true" or "false">
+ keycodefile <keycodes file path>
+
+By default, the X11 event handler in Basilisk II uses KeySyms to translate keyboard event to Mac keycodes. While this method is very compatible and ought to work with all X servers, it only works well if your keyboard has a US layout. If you set "keycodes" to "true", Basilisk II will use raw keycodes instead of KeySyms. The keycode depends only on the physical location of a key on the keyboard and not on the selected keymap. Unfortunately it depends on the X server being used and possibly also on the type of keyboard attached. So Basilisk II needs a table to translate X keycodes to Mac keycodes.
+
+This table is read by default from <code>/usr/local/share/BasiliskII/keycodes</code> unless you specify a different file with the "keycodefile" item. A sample keycode file is included with Basilisk II.
+
+====Mouse wheel====
+
+=====Mode=====
+
+Usage:
+ mousewheelmode <mode>
+
+If you have a mouse with a wheel, this option specifies whether moving the wheel will be reported to the MacOS as "Page up/down" (mode 0) or "Cursor up/down" (mode 1) keys.
+
+=====Number of lines=====
+
+Usage:
+ mousewheellines <number of lines>
+
+If "mousewheelmode" is set to mode 1 (Cursor up/down), this option sets the number of key events sent to MacOS for each wheel movement (the number of lines to scroll).
+
+----
+===Sound===
+
+Usage:
+ dsp <device name>
+ mixer <device name>
+
+Under Linux and FreeBSD, this specifies the devices to be used for sound output and volume control, respectively. The defaults are <code>/dev/dsp</code> and <code>/dev/mixer</code>.
 
 ----
 ==Negatives==
@@ -280,73 +336,3 @@ Usage:
  nogui <"true" or "false">
 
 Set this to "true" to disable the GUI preferences editor and GUI error alerts. All errors will then be reported to stdout. The default is "false".
-
-----
-=System-specific configuration=
-
-==Unix==
-
- (Editing...)
-
-Usage:
- keycodes <"true" or "false">
- keycodefile <keycodes file path>
-
-By default, the X11 event handler in Basilisk II uses KeySyms to translate keyboard event to Mac keycodes. While this method is very compatible and ought to work with all X servers, it only works well if your keyboard has a US layout. If you set "keycodes" to "true", Basilisk II will use raw keycodes instead of KeySyms. The keycode depends only on the physical location of a key on the keyboard and not on the selected keymap. Unfortunately it depends on the X server being used and possibly also on the type of keyboard attached. So Basilisk II needs a table to translate X keycodes to Mac keycodes.
-
-This table is read by default from /usr/local/share/BasiliskII/keycodes unless you specify a different file with the "keycodefile" item. A sample keycode file is included with Basilisk II.
-
-Usage:
- fbdevicefile <fbdevices file path>
-
-This option specifies the file that contains frame buffer device specifications for the fbdev-DGA video mode (when Basilisk II was configured with --enable-fbdev-dga). The default location of the file is <code>/usr/local/share/BasiliskII/fbdevices</code>. A sample file is included with Basilisk II.
-
-Usage:
- mousewheelmode <mode>
-
-If you have a mouse with a wheel, this option specifies whether moving the wheel will be reported to the MacOS as "Page up/down" (mode 0) or "Cursor up/down" (mode 1) keys.
-
-Usage:
- mousewheellines <number of lines>
-
-If "mousewheelmode" is set to mode 1 (Cursor up/down), this option sets the number of key events sent to MacOS for each wheel movement (the number of lines to scroll).
-
-Usage:
- ignoresegv <"true" or "false">
-
-Set this to "true" to ignore illegal memory accesses. The default is "false". This feature is only implemented on the following platforms: Linux/x86, Linux/ppc, Darwin/ppc.
-
-Usage:
- dsp <device name>
- mixer <device name>
-
-Under Linux and FreeBSD, this specifies the devices to be used for sound output and volume control, respectively. The defaults are "/dev/dsp" and "/dev/mixer".
-
-==JIT-specific configuration==
-
-A Just-In-Time (JIT) translation engine is available for x86. This is aimed at translating 68040 instructions to native equivalent code sequences, thus providing faster emulation speeds.
-
-Usage:
- jit <"true" or "false">
-
-Set this to "true" to enable the JIT compiler. Default value is "true" if the JIT compiler was compiled in. Besides, this is effective only if Basilisk II is configured to emulate a 68040.
-
-Usage:
- jitfpu <"true" or "false">
-
-Set this to "true" to enable translation of floating-point (FPU) instructions. Default is "true".
-
-Usage:
- jitcachesize <size>
-
-Allocate "size" kilobytes of RAM for the translation cache. The value given will be rounded down to the nearest multiple of a page size. Minimal value is "2048" (2MB). Default value is "8192" (8MB).
-
-Usage:
- jitlazyflush <"true" or "false">
-
-Set this to "true" to enable lazy invalidation of the translation cache. This is always recommended as it usually makes the system more responsive and faster, especially while running MacOS 8.X. Default value is "true".
-
-Usage:
- jitdebug <"true" or "false">
-
-Set this to "true" to enable the JIT debugger. This requires a build of Basilisk II with the cxmon debugger. Default is "false".
