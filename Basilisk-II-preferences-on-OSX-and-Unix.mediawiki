@@ -371,8 +371,3 @@ Probably only for Sheepshaver:
  {"gfxaccel", TYPE_BOOLEAN, false,   "turn on QuickDraw acceleration"}
  {"ignoreillegal", TYPE_BOOLEAN, false, "ignore illegal instructions"}
  {"jit68k", TYPE_BOOLEAN, false,     "enable 68k DR emulator"}
-
-Probably works:
-
- {"nonet", TYPE_BOOLEAN, false,      "don't use Ethernet"}
- {"noclipconversion", TYPE_BOOLEAN, false, "don't convert clipboard contents"}
