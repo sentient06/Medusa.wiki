@@ -208,7 +208,7 @@ The "video mode" is one of the following:
 
 <s>If not specified, the default is 32. There is currently no way to switch between the Mac OS X and Basilisk II display, but Apple-Option-Escape instantly and safely terminates the Basilisk II program.</s>
 
-Update: `full` will not work. No idea where it comes from. Use `dga` instead.
+Update: <code>full</code> will not work. No idea where it comes from. Use <code>dga</code> instead.
 
 ===Frame skip===
 
