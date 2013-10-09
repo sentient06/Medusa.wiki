@@ -190,7 +190,7 @@ Color display in an X11 window of the given size. There are several resolutions 
 
 =====Full-screen=====
 
-'If Basilisk II was configured with "--enable-xf86-dga":'
+'''If Basilisk II was configured with "--enable-xf86-dga":'''
 
  dga/<width>/<height>
 
@@ -200,7 +200,7 @@ Full-screen display using the XFree86 DGA extension. The color depth (8/15/24 bi
 
 If both width and height are set to 0: <code>dga/0/0</code> it results in a "complete screen mode".
 
-'If Basilisk II was configured with "--enable-fbdev-dga":'
+'''If Basilisk II was configured with "--enable-fbdev-dga":'''
 
  dga/<frame buffer name>
 
@@ -232,7 +232,7 @@ Usage:
 
 The first item describes the serial port to be used as Port A (Modem Port) by Basilisk II and the second item describes the serial port to be used as Port B (Printer Port). If no "seriala" or "serialb" lines are given, Basilisk II will try to automatically detect and use installed serial ports. The "serial port description" is a platform-dependant description of a serial port.
 
-'In Unix:'
+'''In Unix:'''
 
 Specify the device name of a serial port (e.g. "/dev/ttyS0") or a parallel "lp" port (e.g. "/dev/lp1"; this only works under Linux and FreeBSD). See below for more information about parallel ports.
 
@@ -297,6 +297,38 @@ Usage:
  mixer <device name>
 
 Under Linux and FreeBSD, this specifies the devices to be used for sound output and volume control, respectively. The defaults are <code>/dev/dsp</code> and <code>/dev/mixer</code>.
+
+----
+===JIT settings===
+
+==JIT-specific configuration==
+
+A Just-In-Time (JIT) translation engine is available for x86. This is aimed at translating 68040 instructions to native equivalent code sequences, thus providing faster emulation speeds.
+
+Usage:
+ jit <"true" or "false">
+
+Set this to "true" to enable the JIT compiler. Default value is "true" if the JIT compiler was compiled in. Besides, this is effective only if Basilisk II is configured to emulate a 68040.
+
+Usage:
+ jitfpu <"true" or "false">
+
+Set this to "true" to enable translation of floating-point (FPU) instructions. Default is "true".
+
+Usage:
+ jitcachesize <size>
+
+Allocate "size" kilobytes of RAM for the translation cache. The value given will be rounded down to the nearest multiple of a page size. Minimal value is "2048" (2MB). Default value is "8192" (8MB).
+
+Usage:
+ jitlazyflush <"true" or "false">
+
+Set this to "true" to enable lazy invalidation of the translation cache. This is always recommended as it usually makes the system more responsive and faster, especially while running MacOS 8.X. Default value is "true".
+
+Usage:
+ jitdebug <"true" or "false">
+
+Set this to "true" to enable the JIT debugger. This requires a build of Basilisk II with the cxmon debugger. Default is "false".
 
 ----
 ==Negatives==
