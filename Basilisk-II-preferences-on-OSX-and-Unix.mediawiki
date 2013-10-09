@@ -116,7 +116,9 @@ Specify MacOS drive number of boot volume. "0" (the default) means "boot from fi
 Specify MacOS driver number of boot volume. "0" (the default) means "boot from first bootable volume". Use "-62" to boot from CD-ROM.
 
 ----
-===Ethernet===
+===Networking===
+
+====Ethernet====
 
 Usage:
  ether <ethernet card description>
@@ -125,14 +127,14 @@ This item describes the Ethernet card to be used for Ethernet networking by Basi
 
 General note: To use TCP/IP from MacOS, you should assign a different IP address to the MacOS (entered into the MacOS TCP/IP (or MacTCP) control panel). Otherwise there will be confusion about which operating system will handle incoming packets.
 
-===UDP tunnel===
+====UDP tunnel====
 
 Usage:
  udptunnel <"true" or "false">
 
 Setting this to "true" enables a special network mode in which all network packets sent by MacOS are tunnelled over UDP using the host operating system's native TCP/IP stack. This can only be used to connect computers running Basilisk II (and not, for example, for connecting to the Internet or an AppleShare server running on a real Mac), but it is probably the easiest way to set up a network between two instances of Basilisk II because the UDP tunnelling doesn't require any special kernel modules or network add-ons. It relies on IP broadcasting, however, so its range is limited. It should be fine though for doing a little file sharing or playing Spectre.
 
-===UDP port===
+====UDP port====
 
 Usage:
  udpport <IP port number>
@@ -140,7 +142,7 @@ Usage:
 This item specifies the IP port number to use for the "UDP Tunnel" mode.
 The default is 6066.
 
-===Shared folder===
+====Shared folder====
 
 Usage:
  extfs <direcory path>
