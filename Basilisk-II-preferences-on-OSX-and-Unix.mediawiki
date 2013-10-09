@@ -199,14 +199,16 @@ The "video mode" is one of the following:
  win/<width>/<height>
  win/<width>/<height>/<bits per pixel>
 
-A refreshed (and buffered) Quartz window:
+<s>A refreshed (and buffered) Quartz window:</s>
 
  full/<width>/<height>
  full/<width>/<height>/<bits per pixel>
 
-A CGDirectDisplay full screen mode. "bits" can currently be 8, 16 or 32.
+<s>A CGDirectDisplay full screen mode.</s> "bits" can currently be 8, 16 or 32.
 
-If not specified, the default is 32. There is currently no way to switch between the Mac OS X and Basilisk II display, but Apple-Option-Escape instantly and safely terminates the Basilisk II program.
+<s>If not specified, the default is 32. There is currently no way to switch between the Mac OS X and Basilisk II display, but Apple-Option-Escape instantly and safely terminates the Basilisk II program.</s>
+
+Update: `full` will not work. No idea where it comes from. Use `dga` instead.
 
 ===Frame skip===
 
