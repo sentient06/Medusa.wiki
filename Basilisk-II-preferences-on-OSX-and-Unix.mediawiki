@@ -72,6 +72,8 @@ Set this to "true" to ignore illegal memory accesses. The default is "false". Th
 ----
 ===Disks===
 
+====Hard drives (standard disks)====
+
 Usage:
  disk <volume description>
 
@@ -82,20 +84,20 @@ If the volume description is prefixed by an asterisk ("*"), the volume is write 
 
 Basilisk II can also handle some types of Mac "disk image" files directly, as long as they are uncompressed and unencoded.
 
-====Unix====
+====HFS Partitions====
 
 To specify an HFS partition, simply specify its path, i.e. <code>/dev/sda5</code>.
 
-If you want to access a MacOS-partitioned hard disk or removable volume (Jaz, Zip etc.) and your operating system doesn't understand MacOS partition tables, you can specify the block device name (e.g. "/dev/sda") to access the first HFS partition on the device. Under Linux, if you don't specify any volumes, Basilisk II will search /etc/fstab for unmounted HFS partitions and use these.
+If you want to access a MacOS-partitioned hard disk or removable volume (Jaz, Zip etc.) and your operating system doesn't understand MacOS partition tables, you can specify the block device name (e.g. "/dev/sda") to access the first HFS partition on the device. Under Linux, if you don't specify any volumes, Basilisk II will search <code>/etc/fstab</code> for unmounted HFS partitions and use these.
 
-===Floppy disks===
+====Floppy disks====
 
 Usage:
  floppy <floppy drive description>
 
 This item describes one floppy drive to be used by Basilisk II. There can be multiple "floppy" lines in the preferences file. If no "floppy" line is given, Basilisk II will try to automatically detect and use installed floppy drives. The format of the "floppy drive description" is the same as that of "disk" lines.
 
-===CD-ROM disks===
+====CD-ROM disks====
 
 Usage:
  cdrom <CD-ROM drive description>
