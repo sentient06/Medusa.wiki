@@ -49,9 +49,9 @@ Usage:
 This item specifies the file name of the Mac ROM file to be used by Basilisk II. If no "rom" line is given, the ROM file has to be named "ROM" and put in the same directory as the Basilisk II executable.
 
 ----
-====Memory====
+===Memory===
 
-=====RAM=====
+====RAM====
 
 Usage:
  ramsize <bytes>
@@ -62,7 +62,7 @@ The value given will be rounded down to the nearest multiple of 1MB.
 
 If you are using a '''Mac Classic ROM''', the maximum available value is 4MB and higher values will be ignored. The default is 8MB.
 
-=====Illegal Memory Access=====
+====Illegal Memory Access====
 
 Usage:
  ignoresegv <"true" or "false">
