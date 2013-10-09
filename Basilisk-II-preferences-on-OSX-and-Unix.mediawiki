@@ -359,11 +359,11 @@ Set this to "true" to disable the GUI preferences editor and GUI error alerts. A
 
 Here is a list of mysterious settings found in the Basilisk II source code. I hope to address their meaning soon enough.
 
-    {"windowmodes", TYPE_INT32, false,  "bitmap of allowed window video modes"}
-    {"screenmodes", TYPE_INT32, false,  "bitmap of allowed fullscreen video modes"}
-    ! static
-    {"gfxaccel", TYPE_BOOLEAN, false,   "turn on QuickDraw acceleration"}
-    {"nonet", TYPE_BOOLEAN, false,      "don't use Ethernet"}
-    {"noclipconversion", TYPE_BOOLEAN, false, "don't convert clipboard contents"}
-    {"ignoreillegal", TYPE_BOOLEAN, false, "ignore illegal instructions"}
-    {"jit68k", TYPE_BOOLEAN, false,     "enable 68k DR emulator"}
+ {"windowmodes", TYPE_INT32, false,  "bitmap of allowed window video modes"}
+ {"screenmodes", TYPE_INT32, false,  "bitmap of allowed fullscreen video modes"}
+ ! static
+ {"gfxaccel", TYPE_BOOLEAN, false,   "turn on QuickDraw acceleration"}
+ {"nonet", TYPE_BOOLEAN, false,      "don't use Ethernet"}
+ {"noclipconversion", TYPE_BOOLEAN, false, "don't convert clipboard contents"}
+ {"ignoreillegal", TYPE_BOOLEAN, false, "ignore illegal instructions"}
+ {"jit68k", TYPE_BOOLEAN, false,     "enable 68k DR emulator"}
