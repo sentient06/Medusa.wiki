@@ -366,8 +366,3 @@ Probably old settings used in BeOS:
 
 In sheepshaver's code I found this comment:
   // Look-up priorities are: "screen", "screenmodes", "windowmodes".
-
-Probably only for Sheepshaver:
- {"gfxaccel", TYPE_BOOLEAN, false,   "turn on QuickDraw acceleration"}
- {"ignoreillegal", TYPE_BOOLEAN, false, "ignore illegal instructions"}
- {"jit68k", TYPE_BOOLEAN, false,     "enable 68k DR emulator"}
