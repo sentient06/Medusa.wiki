@@ -127,6 +127,14 @@ This item describes the Ethernet card to be used for Ethernet networking by Basi
 
 General note: To use TCP/IP from MacOS, you should assign a different IP address to the MacOS (entered into the MacOS TCP/IP (or MacTCP) control panel). Otherwise there will be confusion about which operating system will handle incoming packets.
 
+=====OSX=====
+
+In OSX, the value usually used for the ethernet setting is <code>slirp</code>.
+
+For Mountain Lion upwards, a driver called <code>tap</code> can be used to enable AppleTalk support with the value <code>etherhelper/tap0/bridge0/en0</code>.
+
+Refer to [[http://www.emaculation.com/forum/viewtopic.php?f=6&t=8067]] for more details.
+
 ====UDP tunnel====
 
 Usage:
