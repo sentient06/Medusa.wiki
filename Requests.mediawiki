@@ -25,9 +25,15 @@
 *''<s>Update all VM's icons when necessary (rom deleted, for example)</s> (done)''
 *''<s>Fix "run button" state when focus is back to the list window</s> (done)''
 '''Still in progress (v1.1.0a8):'''
+*''<s>Add basic support for keyboard settings.</s> (done)''
+*''<s>Fix checking for bootable partitions and HFS+ disks.</s> (done)''
+*''<s>Fix checking for HFV and DSK files.</s> (done)''
+*''<s>Add advanced option for using tap0 instead of slirp ethernet.</s> (done)''
+*''<s>Fix setting to get prefered shared folder path.</s> (done)''
+*''Migration from coredata from previous release. (in progress)''
 *''Medusa's Help (in progress)''
 '''Maybe next version:'''
-*Keyboard layout setting support
+*Add complete support for keyboard settings.
 *Ability to detect current screen resolution (use in video settings)
 '''Under the hood changes:'''
 *''<s>Ability to recognise a bigger number of ROM images (including PPC)</s> (done in builds 2 and 3, refer to Mac ROMan)''
