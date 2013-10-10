@@ -50,5 +50,6 @@
 *''<s>Fix issue that allows an empty vm's settings window if machine is deleted</s> (done in build 5)''
 *''<s>Fix several leaking memory issues</s> (done in build 6)''
 *''<s>Fix several managed object context bugs</s> (done in build 7)''
+*''<s>Added several advanced hidden options such as mac model choosing</s> (done in build 8)''
 '''Not being developed:'''
 *<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
