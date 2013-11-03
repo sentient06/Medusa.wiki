@@ -33,12 +33,11 @@
 *''<s>Fix checking for HFV and DSK files.</s> (done)''
 *''<s>Add advanced option for using tap0 instead of slirp ethernet.</s> (done)''
 *''<s>Fix setting to get prefered shared folder path.</s> (done)''
-*''Migration from coredata from previous release. (in progress)''
-*''Medusa's Help (in progress)''
 '''Maybe next version:'''
 *Add complete support for keyboard settings.
 *Ability to detect current screen resolution (use in video settings)
 *Ability to kill emulator process.
+*''Medusa's Help (in progress)''
 '''Under the hood changes:'''
 *''<s>Ability to recognise a bigger number of ROM images (including PPC)</s> (done in builds 2 and 3, refer to Mac ROMan)''
 *Test launching emulator method:
@@ -57,3 +56,4 @@
 *''<s>Added several advanced hidden options such as mac model choosing</s> (done in build 8)''
 '''Not being developed:'''
 *<s>Option to generate writable DMG files to be used as disks</s> - will not be implemented, check HFSUtils GUI instead.
+*<s>Migration from coredata from previous release.</s> - Won't support betas.
