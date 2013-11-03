@@ -1,37 +1,216 @@
+I am still organising this content. Most of the options work just like Basilisk's. Be patient.
+
 Common preferences items (those which exist on all platforms)
 
-	{"disk", TYPE_STRING, true,         "device/file name of Mac volume"},
-	{"floppy", TYPE_STRING, true,       "device/file name of Mac floppy drive"},
-	{"cdrom", TYPE_STRING, true,        "device/file names of Mac CD-ROM drive"},
-	{"extfs", TYPE_STRING, false,       "root path of ExtFS"},
-	{"scsi0", TYPE_STRING, false,       "SCSI target for Mac SCSI ID 0"},
-	{"scsi1", TYPE_STRING, false,       "SCSI target for Mac SCSI ID 1"},
-	{"scsi2", TYPE_STRING, false,       "SCSI target for Mac SCSI ID 2"},
-	{"scsi3", TYPE_STRING, false,       "SCSI target for Mac SCSI ID 3"},
-	{"scsi4", TYPE_STRING, false,       "SCSI target for Mac SCSI ID 4"},
-	{"scsi5", TYPE_STRING, false,       "SCSI target for Mac SCSI ID 5"},
-	{"scsi6", TYPE_STRING, false,       "SCSI target for Mac SCSI ID 6"},
-	{"screen", TYPE_STRING, false,      "video mode"},
-	{"windowmodes", TYPE_INT32, false,  "bitmap of allowed window video modes"},
-	{"screenmodes", TYPE_INT32, false,  "bitmap of allowed fullscreen video modes"},
-	{"seriala", TYPE_STRING, false,     "device name of Mac serial port A"},
-	{"serialb", TYPE_STRING, false,     "device name of Mac serial port B"},
-	{"rom", TYPE_STRING, false,         "path of ROM file"},
-	{"bootdrive", TYPE_INT32, false,    "boot drive number"},
-	{"bootdriver", TYPE_INT32, false,   "boot driver number"},
-	{"ramsize", TYPE_INT32, false,      "size of Mac RAM in bytes"},
-	{"frameskip", TYPE_INT32, false,    "number of frames to skip in refreshed video modes"},
-	{"gfxaccel", TYPE_BOOLEAN, false,   "turn on QuickDraw acceleration"},
-	{"nocdrom", TYPE_BOOLEAN, false,    "don't install CD-ROM driver"},
-	{"nonet", TYPE_BOOLEAN, false,      "don't use Ethernet"},
-	{"nosound", TYPE_BOOLEAN, false,    "don't enable sound output"},
-	{"nogui", TYPE_BOOLEAN, false,      "disable GUI"},
-	{"noclipconversion", TYPE_BOOLEAN, false, "don't convert clipboard contents"},
-	{"ignoresegv", TYPE_BOOLEAN, false, "ignore illegal memory accesses"},
-	{"ignoreillegal", TYPE_BOOLEAN, false, "ignore illegal instructions"},
-	{"jit", TYPE_BOOLEAN, false,        "enable JIT compiler"},
-	{"jit68k", TYPE_BOOLEAN, false,     "enable 68k DR emulator"},
-	{"keyboardtype", TYPE_INT32, false, "hardware keyboard type"},
+===Disk===
+Usage:
+ disk <volume description>
+
+TYPE_STRING, true
+
+device/file name of Mac volume
+
+===Floppy===
+Usage:
+ floppy <volume description>
+
+TYPE_STRING, true
+
+device/file name of Mac floppy drive
+
+===Cdrom===
+Usage:
+ cdrom <volume description>
+
+TYPE_STRING, true
+
+device/file names of Mac CD-ROM drive
+
+===Extfs===
+Usage:
+ extfs <direcory path>
+
+TYPE_STRING, false
+
+root path of ExtFS
+
+===Scsi0===
+Usage:
+ scsi0 <SCSI target> ... scsi6 <SCSI target>
+
+TYPE_STRING, false
+
+SCSI target for Mac SCSI ID 0
+
+===Screen===
+Usage:
+ screen <>
+
+TYPE_STRING, false
+
+video mode
+
+===Windowmodes===
+Usage:
+ windowmodes <>
+
+TYPE_INT32, false
+
+bitmap of allowed window video modes
+
+===Screenmodes===
+Usage:
+ screenmodes <>
+
+TYPE_INT32, false
+
+bitmap of allowed fullscreen video modes
+
+===Seriala===
+Usage:
+ seriala <>
+
+TYPE_STRING, false
+
+device name of Mac serial port A
+
+===Serialb===
+Usage:
+ serialb <>
+
+TYPE_STRING, false
+
+device name of Mac serial port B
+
+===Rom===
+Usage:
+ rom <>
+
+TYPE_STRING, false
+
+path of ROM file
+
+===Bootdrive===
+Usage:
+ bootdrive <>
+
+TYPE_INT32, false
+
+boot drive number
+
+===Bootdriver===
+Usage:
+ bootdriver <>
+
+TYPE_INT32, false
+
+boot driver number
+
+===Ramsize===
+Usage:
+ ramsize <>
+
+TYPE_INT32, false
+
+size of Mac RAM in bytes
+
+===Frameskip===
+Usage:
+ frameskip <>
+
+TYPE_INT32, false
+
+number of frames to skip in refreshed video modes
+
+===Gfxaccel===
+Usage:
+ gfxaccel <>
+
+TYPE_BOOLEAN, false
+
+turn on QuickDraw acceleration
+
+===Nocdrom===
+Usage:
+ nocdrom <>
+
+TYPE_BOOLEAN, false
+
+don't install CD-ROM driver
+
+===Nonet===
+Usage:
+ nonet <>
+
+TYPE_BOOLEAN, false
+
+don't use Ethernet
+
+===Nosound===
+Usage:
+ nosound <>
+
+TYPE_BOOLEAN, false
+
+don't enable sound output
+
+===Nogui===
+Usage:
+ nogui <>
+
+TYPE_BOOLEAN, false
+
+disable GUI
+
+===Noclipconversion===
+Usage:
+ noclipconversion <>
+
+TYPE_BOOLEAN, false
+
+don't convert clipboard contents
+
+===Ignoresegv===
+Usage:
+ ignoresegv <>
+
+TYPE_BOOLEAN, false
+
+ignore illegal memory accesses
+
+===Ignoreillegal===
+Usage:
+ ignoreillegal <>
+
+TYPE_BOOLEAN, false
+
+ignore illegal instructions
+
+===Jit===
+Usage:
+ jit <>
+
+TYPE_BOOLEAN, false
+
+enable JIT compiler
+
+===Jit68k===
+Usage:
+ jit68k <>
+
+TYPE_BOOLEAN, false
+
+enable 68k DR emulator
+
+===Keyboardtype===
+Usage:
+ keyboardtype <>
+
+TYPE_INT32, false
+
+hardware keyboard type
+
+----
 
 Default values for preferences items
 
