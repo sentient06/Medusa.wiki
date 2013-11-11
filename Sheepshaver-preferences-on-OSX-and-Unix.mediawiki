@@ -2,183 +2,24 @@ I am still organising this content. Most of the options work just like Basilisk'
 
 Common preferences items (those which exist on all platforms)
 
-===Disk===
-Usage:
- disk <volume description>
+There is no official documentation on the SheepShaver Preferences file format and the existing information is not satisfactory. I'll copy here the information I got from SheepShaver's source code and cross-reference with Basilisk II's counterparts when applicable. With time, I hope to slowly complete this list to have a convenient reference on this matter.
 
-TYPE_STRING, true
+=Configuration=
 
-device/file name of Mac volume
+==General rules==
+SheepShaver is configured via the preferences file, which is a text file usually stored in the home directory of the user as so: <code>~/.sheepshaver_prefs</code>.
 
-===Floppy===
-Usage:
- floppy <volume description>
+If no preferences file is present, SheepShaver will create one with the default settings upon startup.
 
-TYPE_STRING, true
+The preferences file can be elsewhere if SheepShaver starts with the <code>--config</code> parameter.
 
-device/file name of Mac floppy drive
+==Preferences File Format==
 
-===Cdrom===
-Usage:
- cdrom <volume description>
+The preferences file is a text file editable with any text editor.
+Each line in this file has the format "keyword value" and describes one preferences item. For each keyword, the meaning of the "value" string may vary across platforms. The following keywords exist:
 
-TYPE_STRING, true
-
-device/file names of Mac CD-ROM drive
-
-===Extfs===
-Usage:
- extfs <direcory path>
-
-TYPE_STRING, false
-
-root path of ExtFS
-
-===Scsi0===
-Usage:
- scsi0 <SCSI target> ... scsi6 <SCSI target>
-
-TYPE_STRING, false
-
-SCSI target for Mac SCSI ID 0
-
-===Screen===
-Usage:
- screen <>
-
-TYPE_STRING, false
-
-video mode
-
-===Windowmodes===
-Usage:
- windowmodes <>
-
-TYPE_INT32, false
-
-bitmap of allowed window video modes
-
-===Screenmodes===
-Usage:
- screenmodes <>
-
-TYPE_INT32, false
-
-bitmap of allowed fullscreen video modes
-
-===Seriala===
-Usage:
- seriala <>
-
-TYPE_STRING, false
-
-device name of Mac serial port A
-
-===Serialb===
-Usage:
- serialb <>
-
-TYPE_STRING, false
-
-device name of Mac serial port B
-
-===Rom===
-Usage:
- rom <>
-
-TYPE_STRING, false
-
-path of ROM file
-
-===Bootdrive===
-Usage:
- bootdrive <>
-
-TYPE_INT32, false
-
-boot drive number
-
-===Bootdriver===
-Usage:
- bootdriver <>
-
-TYPE_INT32, false
-
-boot driver number
-
-===Ramsize===
-Usage:
- ramsize <>
-
-TYPE_INT32, false
-
-size of Mac RAM in bytes
-
-===Frameskip===
-Usage:
- frameskip <>
-
-TYPE_INT32, false
-
-number of frames to skip in refreshed video modes
-
-===Gfxaccel===
-Usage:
- gfxaccel <>
-
-TYPE_BOOLEAN, false
-
-turn on QuickDraw acceleration
-
-===Nocdrom===
-Usage:
- nocdrom <>
-
-TYPE_BOOLEAN, false
-
-don't install CD-ROM driver
-
-===Nonet===
-Usage:
- nonet <>
-
-TYPE_BOOLEAN, false
-
-don't use Ethernet
-
-===Nosound===
-Usage:
- nosound <>
-
-TYPE_BOOLEAN, false
-
-don't enable sound output
-
-===Nogui===
-Usage:
- nogui <>
-
-TYPE_BOOLEAN, false
-
-disable GUI
-
-===Noclipconversion===
-Usage:
- noclipconversion <>
-
-TYPE_BOOLEAN, false
-
-don't convert clipboard contents
-
-===Ignoresegv===
-Usage:
- ignoresegv <>
-
-TYPE_BOOLEAN, false
-
-ignore illegal memory accesses
-
-===Ignoreillegal===
+----
+===*Ignore Illegal Instructions===
 Usage:
  ignoreillegal <>
 
@@ -186,29 +27,285 @@ TYPE_BOOLEAN, false
 
 ignore illegal instructions
 
-===Jit===
+----
+===Rom file===
+
 Usage:
- jit <>
+ rom <ROM file path>
+
+This item specifies the file name of the Mac ROM file to be used by Basilisk II. If no "rom" line is given, the ROM file has to be named "ROM" and put in the same directory as the Basilisk II executable.
+
+----
+===Memory===
+
+====RAM====
+
+Usage:
+ ramsize <bytes>
+
+Allocate "bytes" bytes of RAM for MacOS system and application memory.
+
+The value given will be rounded down to the nearest multiple of 1MB.
+
+If you are using a '''Mac Classic ROM''', the maximum available value is 4MB and higher values will be ignored. The default is 8MB.
+
+''Tests suggest there is a limit of 1GB (1024MB).''
+
+====Illegal Memory Access====
+
+Usage:
+ ignoresegv <"true" or "false">
+
+Set this to "true" to ignore illegal memory accesses. The default is "false". This feature is only implemented on the following platforms: Linux/x86, Linux/ppc, Darwin/ppc.
+
+----
+===Disks===
+
+====Hard drives (standard disks)====
+
+Usage:
+ disk <volume description>
+
+This item describes one MacOS volume to be mounted by Basilisk II.
+There can be multiple "disk" lines in the preferences file. Basilisk II can handle hardfiles (byte-per-byte images of HFS volumes in a file on the host system), HFS partitions on hard disks etc., and MacOS-partitioned disks (it can only access the first partition, though). The "volume description" is either the pathname of a hardfile or a platform-dependant description of an HFS partition or drive.
+
+If the volume description is prefixed by an asterisk ("*"), the volume is write protected for MacOS.
+
+Basilisk II can also handle some types of Mac "disk image" files directly, as long as they are uncompressed and unencoded.
+
+====HFS Partitions====
+
+To specify an HFS partition, simply specify its path, i.e. <code>/dev/sda5</code>.
+
+If you want to access a MacOS-partitioned hard disk or removable volume (Jaz, Zip etc.) and your operating system doesn't understand MacOS partition tables, you can specify the block device name (e.g. "/dev/sda") to access the first HFS partition on the device. Under Linux, if you don't specify any volumes, Basilisk II will search <code>/etc/fstab</code> for unmounted HFS partitions and use these.
+
+====Floppy disks====
+
+Usage:
+ floppy <floppy drive description>
+
+This item describes one floppy drive to be used by Basilisk II. There can be multiple "floppy" lines in the preferences file. If no "floppy" line is given, Basilisk II will try to automatically detect and use installed floppy drives. The format of the "floppy drive description" is the same as that of "disk" lines.
+
+====CD-ROM disks====
+
+Usage:
+ cdrom <CD-ROM drive description>
+
+This item describes one CD-ROM drive to be used by Basilisk II. There can be multiple "cdrom" lines in the preferences file. If no "cdrom" line is given, Basilisk II will try to automatically detect and use installed CD-ROM drives. The format of the "CD-ROM drive description" is the same as that of "disk" lines.
+
+====Boot drive options====
+
+Usage:
+ bootdrive <drive number>
+
+Specify MacOS drive number of boot volume. "0" (the default) means "boot from first bootable volume".
+
+ bootdriver <driver number>
+
+Specify MacOS driver number of boot volume. "0" (the default) means "boot from first bootable volume". Use "-62" to boot from CD-ROM.
+
+----
+===Networking===
+
+====Shared folder====
+
+Usage:
+ extfs <direcory path>
+
+This item specifies the root directory for the "Host Directory Tree" file system (the "Unix/BeOS/Amiga/..." icon on the Finder desktop).
+All objects contained in that directory are accessible by Mac applications.
+
+This feature is only available when File System Manager V1.2 or later is installed on the Mac side. FSM 1.2 is built-in beginning with MacOS 7.6 and can be installed as a system extension (downloadable from Apple, look for the FSM SDK in the developer section) for earlier MacOS versions.
+
+----
+===SCSI===
+
+Usage:
+ scsi0 <SCSI target> ... scsi6 <SCSI target>
+
+These items describe the SCSI target to be used for a given Mac SCSI ID by Basilisk II. Basilisk II emulates the old SCSI Manager and allows to assign a different SCSI target (they don't even have to be on the same SCSI bus) for each SCSI ID (0..6) as seen by the MacOS. "scsi0" describes the target for ID 0, "scsi1" the target for ID 1 etc.
+The format of the "SCSI target" is platform specific.
+
+====Linux====
+
+The "SCSI target" has to be the name of a device that complies to the Generic SCSI driver API. On a standard Linux installation, these devices are <code>/dev/sg0</code>, <code>/dev/sg1</code> etc. Note that you must have appropriate access rights to these devices and that Generic SCSI support has to be compiled into the kernel.
+
+====FreeBSD====
+
+The "SCSI target" has the format <code><id>/<lun></code> (i.e. "2/0").
+
+----
+===Display settings===
+
+Usage:
+ screen <video mode>
+
+This item describes the type of video display to be used by default for Basilisk II. If you are using a '''Mac Classic ROM''', the display is always '''1-bit 512x342''' and this item is ignored. The format of the "video mode" is platform specific.
+
+====Video modes====
+
+The "video mode" is one of the following (applies for Unix):
+
+=====Windowed (default)=====
+
+ win/<width>/<height>
+ win/<width>/<height>/<bits per pixel>
+
+Color display in an X11 window of the given size. There are several resolutions and color depths available. The set of color depths depends on the capabilities of the X11 server, the operating system, and Basilisk II compile-time options, but 1 bit and the default depth of the X11 screen should always be available.
+
+=====Full-screen=====
+
+'''If Basilisk II was configured with "--enable-xf86-dga":'''
+
+ dga/<width>/<height>
+
+Full-screen display using the XFree86 DGA extension. The color depth (8/15/24 bit) depends on the depth of the underlying X11 screen.
+
+<code>width</code> and <code>height</code> specify the maximum width/height to use.
+
+If both width and height are set to 0: <code>dga/0/0</code> it results in a "complete screen mode".
+
+'''If Basilisk II was configured with "--enable-fbdev-dga":'''
+
+ dga/<frame buffer name>
+
+Full-screen display using the frame buffer device <code>/dev/fb</code>. The color depth (8/15/24 bit) depends on the depth of the underlying X11 screen.
+
+The <code>frame buffer name</code> is looked up in the "fbdevices" file (which path can be specified with the "fbdevicefile" prefs item) to determine certain characteristics of the device (doing a "ls -l /dev/fb" should tell you what your frame buffer name is).
+
+====Frame skipping====
+
+Usage:
+ frameskip <frames to skip>
+
+For refreshed graphics modes (usually window modes), this specifies how many frames to skip after drawing one frame. Higher values make the video display more responsive but require more processing power.
+The default is "8". Under Unix/X11, a value of "0" selects a "dynamic" update mode that cuts the display into rectangles and updates each rectangle individually, depending on display changes.
+
+====*Window Modes====
+Usage:
+ windowmodes <>
+
+TYPE_INT32, false
+
+bitmap of allowed window video modes
+
+====*Screen Modes====
+Usage:
+ screenmodes <>
+
+TYPE_INT32, false
+
+bitmap of allowed fullscreen video modes
+
+
+===*QuickDraw Acceleration===
+Usage:
+ gfxaccel <>
 
 TYPE_BOOLEAN, false
 
-enable JIT compiler
+turn on QuickDraw acceleration
 
-===Jit68k===
+----
+===Serial ports===
+
 Usage:
- jit68k <>
+ seriala <serial port description>
+ serialb <serial port description>
+
+The first item describes the serial port to be used as Port A (Modem Port) by Basilisk II and the second item describes the serial port to be used as Port B (Printer Port). If no "seriala" or "serialb" lines are given, Basilisk II will try to automatically detect and use installed serial ports. The "serial port description" is a platform-dependant description of a serial port.
+
+'''In Unix:'''
+
+Specify the device name of a serial port (e.g. "/dev/ttyS0") or a parallel "lp" port (e.g. "/dev/lp1"; this only works under Linux and FreeBSD). See below for more information about parallel ports.
+
+Parallel ports: If you select a parallel port it will look like a serial port to MacOS but Basilisk II will only allow data output and ignore baud rate settings etc. You should be able to get some printers to work with this method (provided that you have the right printer driver, like "Power Print" (see [[http://www.gdt.com]])).
+
+----
+===Keyboards and mouse===
+
+====Keyboard type (physical layout)====
+
+Usage:
+ keyboardtype <keyboard-id>
+
+Specifies the keyboard type that BasiliskII should report to the MacOS.
+The default is "5" which is a "Apple Extended Keyboard II (ISO)", but many other numbers are understood by most versions of the MacOS (e.g. 11 is a "Macintosh Plus Keyboard with keypad", 13 is a "Apple PowerBook Keyboard (ISO)" )
+
+For additional information, <s>consult the source</s> (which has absolutely nothing about this)
+consult these pages:
+
+[[http://utopia.knoware.nl/users/eprebel/Macintosh/InternationalKeyboards/index.html]]
+[[http://utopia.knoware.nl/users/eprebel/Macintosh/Keyboards/]]
+
+The codes in these pages are Apple's "Standard Resource Types".
+There are two "Reserved Resource Type Names":
+
+*'KCAP' is the "Physical layout of keyboard" (used by Key Caps DA)
+*'KCHR' is the "ASCII mapping" (software)
+
+Basilisk's keyboard layout is the KCAP value.
+
+----
+==JIT settings==
+
+===JIT-specific configuration===
+
+A Just-In-Time (JIT) translation engine is available for x86. This is aimed at translating 68040 instructions to native equivalent code sequences, thus providing faster emulation speeds.
+
+Usage:
+ jit <"true" or "false">
+
+Set this to "true" to enable the JIT compiler. Default value is "true" if the JIT compiler was compiled in. Besides, this is effective only if Basilisk II is configured to emulate a 68040.
+
+====*JIT 68k====
+Usage:
+ jit68k <"true" or "false">
 
 TYPE_BOOLEAN, false
 
 enable 68k DR emulator
 
-===Keyboardtype===
+----
+==Negatives==
+
+===No sound===
+
 Usage:
- keyboardtype <>
+ nosound <"true" or "false">
 
-TYPE_INT32, false
+Set this to "true" to disable all sound output. This is useful if the sound takes too much CPU time on your machine or to get rid of warning messages if Basilisk II can't use your audio hardware.
 
-hardware keyboard type
+===No CD-ROM===
+
+Usage:
+ nocdrom <"true" or "false">
+
+Set this to "true" to disable Basilisk's built-in CD-ROM driver.
+The only reason to do this is if you want to use a third-party CD-ROM driver that uses the SCSI Manager. The default is "false".
+
+===No GUI===
+
+Usage:
+ nogui <"true" or "false">
+
+Set this to "true" to disable the GUI preferences editor and GUI error alerts. All errors will then be reported to stdout. The default is "false".
+
+===*No clipboard conversion===
+Usage:
+ noclipconversion <>
+
+TYPE_BOOLEAN, false
+
+don't convert clipboard contents
+
+===*No network===
+Usage:
+ nonet <>
+
+TYPE_BOOLEAN, false
+
+don't use Ethernet
 
 ----
 
