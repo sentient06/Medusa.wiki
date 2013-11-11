@@ -33,7 +33,7 @@ ignore illegal instructions
 Usage:
  rom <ROM file path>
 
-This item specifies the file name of the Mac ROM file to be used by Basilisk II. If no "rom" line is given, the ROM file has to be named "ROM" and put in the same directory as the Basilisk II executable.
+This item specifies the file name of the Mac ROM file to be used by SheepShaver. If no "rom" line is given, the ROM file has to be named "Mac OS ROM" and put in the same directory as the SheepShaver executable.
 
 ----
 ===Memory===
@@ -66,32 +66,32 @@ Set this to "true" to ignore illegal memory accesses. The default is "false". Th
 Usage:
  disk <volume description>
 
-This item describes one MacOS volume to be mounted by Basilisk II.
-There can be multiple "disk" lines in the preferences file. Basilisk II can handle hardfiles (byte-per-byte images of HFS volumes in a file on the host system), HFS partitions on hard disks etc., and MacOS-partitioned disks (it can only access the first partition, though). The "volume description" is either the pathname of a hardfile or a platform-dependant description of an HFS partition or drive.
+This item describes one MacOS volume to be mounted by SheepShaver.
+There can be multiple "disk" lines in the preferences file. SheepShaver can handle hardfiles (byte-per-byte images of HFS volumes in a file on the host system), HFS partitions on hard disks etc., and MacOS-partitioned disks (it can only access the first partition, though). The "volume description" is either the pathname of a hardfile or a platform-dependant description of an HFS partition or drive.
 
 If the volume description is prefixed by an asterisk ("*"), the volume is write protected for MacOS.
 
-Basilisk II can also handle some types of Mac "disk image" files directly, as long as they are uncompressed and unencoded.
+SheepShaver can also handle some types of Mac "disk image" files directly, as long as they are uncompressed and unencoded.
 
 ====HFS Partitions====
 
 To specify an HFS partition, simply specify its path, i.e. <code>/dev/sda5</code>.
 
-If you want to access a MacOS-partitioned hard disk or removable volume (Jaz, Zip etc.) and your operating system doesn't understand MacOS partition tables, you can specify the block device name (e.g. "/dev/sda") to access the first HFS partition on the device. Under Linux, if you don't specify any volumes, Basilisk II will search <code>/etc/fstab</code> for unmounted HFS partitions and use these.
+If you want to access a MacOS-partitioned hard disk or removable volume (Jaz, Zip etc.) and your operating system doesn't understand MacOS partition tables, you can specify the block device name (e.g. "/dev/sda") to access the first HFS partition on the device. Under Linux, if you don't specify any volumes, SheepShaver will search <code>/etc/fstab</code> for unmounted HFS partitions and use these.
 
 ====Floppy disks====
 
 Usage:
  floppy <floppy drive description>
 
-This item describes one floppy drive to be used by Basilisk II. There can be multiple "floppy" lines in the preferences file. If no "floppy" line is given, Basilisk II will try to automatically detect and use installed floppy drives. The format of the "floppy drive description" is the same as that of "disk" lines.
+This item describes one floppy drive to be used by SheepShaver. There can be multiple "floppy" lines in the preferences file. If no "floppy" line is given, SheepShaver will try to automatically detect and use installed floppy drives. The format of the "floppy drive description" is the same as that of "disk" lines.
 
 ====CD-ROM disks====
 
 Usage:
  cdrom <CD-ROM drive description>
 
-This item describes one CD-ROM drive to be used by Basilisk II. There can be multiple "cdrom" lines in the preferences file. If no "cdrom" line is given, Basilisk II will try to automatically detect and use installed CD-ROM drives. The format of the "CD-ROM drive description" is the same as that of "disk" lines.
+This item describes one CD-ROM drive to be used by SheepShaver. There can be multiple "cdrom" lines in the preferences file. If no "cdrom" line is given, SheepShaver will try to automatically detect and use installed CD-ROM drives. The format of the "CD-ROM drive description" is the same as that of "disk" lines.
 
 ====Boot drive options====
 
@@ -123,7 +123,7 @@ This feature is only available when File System Manager V1.2 or later is install
 Usage:
  scsi0 <SCSI target> ... scsi6 <SCSI target>
 
-These items describe the SCSI target to be used for a given Mac SCSI ID by Basilisk II. Basilisk II emulates the old SCSI Manager and allows to assign a different SCSI target (they don't even have to be on the same SCSI bus) for each SCSI ID (0..6) as seen by the MacOS. "scsi0" describes the target for ID 0, "scsi1" the target for ID 1 etc.
+These items describe the SCSI target to be used for a given Mac SCSI ID by SheepShaver. SheepShaver emulates the old SCSI Manager and allows to assign a different SCSI target (they don't even have to be on the same SCSI bus) for each SCSI ID (0..6) as seen by the MacOS. "scsi0" describes the target for ID 0, "scsi1" the target for ID 1 etc.
 The format of the "SCSI target" is platform specific.
 
 ====Linux====
@@ -140,7 +140,7 @@ The "SCSI target" has the format <code><id>/<lun></code> (i.e. "2/0").
 Usage:
  screen <video mode>
 
-This item describes the type of video display to be used by default for Basilisk II. If you are using a '''Mac Classic ROM''', the display is always '''1-bit 512x342''' and this item is ignored. The format of the "video mode" is platform specific.
+This item describes the type of video display to be used by default for SheepShaver. If you are using a '''Mac Classic ROM''', the display is always '''1-bit 512x342''' and this item is ignored. The format of the "video mode" is platform specific.
 
 ====Video modes====
 
@@ -154,6 +154,8 @@ The "video mode" is one of the following (applies for Unix):
 Color display in an X11 window of the given size. There are several resolutions and color depths available. The set of color depths depends on the capabilities of the X11 server, the operating system, and Basilisk II compile-time options, but 1 bit and the default depth of the X11 screen should always be available.
 
 =====Full-screen=====
+
+ (This part is the Basilisk II's reference. Must check code for SheepShaver.)
 
 '''If Basilisk II was configured with "--enable-xf86-dga":'''
 
@@ -213,13 +215,13 @@ Usage:
  seriala <serial port description>
  serialb <serial port description>
 
-The first item describes the serial port to be used as Port A (Modem Port) by Basilisk II and the second item describes the serial port to be used as Port B (Printer Port). If no "seriala" or "serialb" lines are given, Basilisk II will try to automatically detect and use installed serial ports. The "serial port description" is a platform-dependant description of a serial port.
+The first item describes the serial port to be used as Port A (Modem Port) by SheepShaver and the second item describes the serial port to be used as Port B (Printer Port). If no "seriala" or "serialb" lines are given, SheepShaver will try to automatically detect and use installed serial ports. The "serial port description" is a platform-dependant description of a serial port.
 
 '''In Unix:'''
 
 Specify the device name of a serial port (e.g. "/dev/ttyS0") or a parallel "lp" port (e.g. "/dev/lp1"; this only works under Linux and FreeBSD). See below for more information about parallel ports.
 
-Parallel ports: If you select a parallel port it will look like a serial port to MacOS but Basilisk II will only allow data output and ignore baud rate settings etc. You should be able to get some printers to work with this method (provided that you have the right printer driver, like "Power Print" (see [[http://www.gdt.com]])).
+Parallel ports: If you select a parallel port it will look like a serial port to MacOS but SheepShaver will only allow data output and ignore baud rate settings etc. You should be able to get some printers to work with this method (provided that you have the right printer driver, like "Power Print" (see [[http://www.gdt.com]])).
 
 ----
 ===Keyboards and mouse===
@@ -256,7 +258,7 @@ A Just-In-Time (JIT) translation engine is available for x86. This is aimed at t
 Usage:
  jit <"true" or "false">
 
-Set this to "true" to enable the JIT compiler. Default value is "true" if the JIT compiler was compiled in. Besides, this is effective only if Basilisk II is configured to emulate a 68040.
+Set this to "true" to enable the JIT compiler. Default value is "true" if the JIT compiler was compiled in.
 
 ====*JIT 68k====
 Usage:
@@ -274,7 +276,7 @@ enable 68k DR emulator
 Usage:
  nosound <"true" or "false">
 
-Set this to "true" to disable all sound output. This is useful if the sound takes too much CPU time on your machine or to get rid of warning messages if Basilisk II can't use your audio hardware.
+Set this to "true" to disable all sound output. This is useful if the sound takes too much CPU time on your machine or to get rid of warning messages if SheepShaver can't use your audio hardware.
 
 ===No CD-ROM===
 
