@@ -58,3 +58,7 @@
 **Re-factored interface
 **Dropping splash window (no remorse)
 **Application-nested Basilisk emulator (no need to download it anymore)
+
+*Medusa 1.1.0b ''released''
+Build 1
+**Removed Basilisk II's invisible preferences file from the user's home directory
