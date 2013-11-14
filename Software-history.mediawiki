@@ -57,8 +57,59 @@
 *[[Medusa 1.0.3b]] ''released''
 **Re-factored interface
 **Dropping splash window (no remorse)
-**Application-nested Basilisk emulator (no need to download it anymore)
+**<s>Application-nested Basilisk emulator (no need to download it anymore)</s>
 
 *Medusa 1.1.0b ''released''
 **'''Build 1'''
 ***Removed Basilisk II's invisible preferences file from the user's home directory
+***Medusa accepts .img and .dmg files as disk images
+***New icon
+**'''Build 2:'''
+***Virtual Machine's icon reflects the status (missing disk, ROM, etc)
+***Added JIT compilation option
+***More ROM images checksum added (including PPC)
+**'''Build 3:'''
+***CPU types setting supported
+***Removed ROM and Drives managers
+***Even more ROM images checksum added
+**'''Build 4:'''
+***Added ability to reorder disks using drag & drop (in the Machines' settings)
+***Re-factored assets window
+***Added ability to drag & drop disk images into settings window
+***''Re-factored "drop views" ugly workarounds''
+**'''Build 5:'''
+***Added network settings support
+***Added more video settings options (dynamic frame-skip, etc)
+***Removed application-nested emulator to support different instances
+***Added ability to scan for Basilisk II emulators in Application Support directory
+***Ability to differentiate between "maintained" and "not maintained" versions of Basilisk II
+***Fixed issue that allowed duplicated Machines' settings windows
+***Fixed issue that allowed the existence of an empty Machine's settings window after machine being deleted
+***''Renamed core-data entities (DriveModel vs DrivesModel! Ouch!)''
+***''Improved "delete" action to ask confirmation and delete preferences file''
+**'''Build 6:'''
+***Downloads emulators to Application Support directory
+***''Fixed many memory-leaking issues''
+**'''Build 7:'''
+***Blocks virtual machine from booting if any disks are being used by other machine
+***Updates all Machines' icons when necessary (ROM deleted, for example)
+***Fixed "run button state" bug that would render the button useless when window got new focus
+***''Fixed several "managed object context" bugs''
+**'''Build 8:'''
+***Added basic support for keyboard settings (hidden)
+***Added hidden actions, possible to enable in the preferences:
+****Hidden action to save preferences file
+****Hidden action to select preferences file in Finder
+****Hidden action to stop emulator (won't kill the process)
+***Fixed checking for bootable partitions and HFS+ disks
+***Fixed checking for HFV and DSK files (previously unsupported)
+***Added advanced option for using 'tap0' instead of 'slirp' ethernet
+***Fixed setting to get preferred shared folder path
+***''Added several advanced hidden options such as "Mac model id override"''
+**'''Build 9:'''
+***Unsuccessful migration tests (very unstable, reverted)
+**'''Build 10:'''
+***Re-factored ROM recognition work-flow
+***Re-factored Disk image recognition work-flow
+***Added "open" buttons in Assets Manager
+***Changed "open" windows for sheets
