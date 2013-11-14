@@ -1,6 +1,9 @@
 ===Requests for next release===
-*Support for Keycodes file
+*Ability to identify the OS installed in the disk images
+*Ability to ''really'' kill the emulator's process
 *Ability to delete the NVRAM file
+*Support for the keycodes file
+*Ability to import existent preferences
 '''Still in progress (v1.1.1a1):''
 *Support for SheepShaver - Part I
 **''<s>Ability to parse SheepShaver from the Application Support Directory</s> (done)''
