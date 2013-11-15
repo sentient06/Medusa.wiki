@@ -1,63 +1,4 @@
-*'''Medusa pre-alpha''' - not released
-**Data-model's initial structure with basic entities and relationships
-**Database filled with real-world examples
-**Basic bindings and display of data
-**Basic ROM files access and guessing
-
-*'''Medusa 1.0.0a1''' - not released
-**Basic icon
-**Basic interface design
-**Basic controllers
-**Abstracting data access in model class
-**Basic list view
-**Basic secondary view
-**Basic view bindings for secondary view
-
-*'''Medusa 1.0.0a2''' - not released
-**Re-factored view
-**Disks retrieved from database, binding to view
-**Disk capacity and name of mac model from ROM file
-**Changing database to SQLite format
-**Virtual machine creation's action
-**Secondary view renamed "details"
-
-*'''Medusa 1.0.0a3''' - not released
-**Working inclusion of data
-**Basic saving action for preferences file
-
-*'''Medusa 1.0.0a4''' - not released
-**Basic interface to test ROM
-**Basic interface to test edition
-**Drag & drop support
-**Preferences interface
-**Emulator launching capability
-
-*'''Medusa 1.0.0b''' - ''released''
-**Ability to store a list of ROM files
-**Ability to store a list of Disk files with extensions DSK and HFV
-**Ability to create different Virtual Machines provided there are ROM files
-**Ability to set the disks available for a given Virtual Machine
-**Ability to choose a boot disk in the list
-**Ability to change display settings
-**Ability to execute a fixed-path Basilisk II application
-
-*'''Medusa 1.0.1b''' ''released''
-**Added support for shared directory on Virtual Machines
-**New splash window explaining the basic workflow of the application
-
-*'''Medusa 1.0.2b''' ''released''
-**The main window's interface is redesigned to be more intuitive
-**There are more options on the Virtual Machine's creation
-**Fixed the computer model and ROM information, mistakenly mixed up
-**New ability to duplicate a Virtual Machine
-**Details window was renamed "Settings"
-**New memory settings available
-**New "assets" window to join together drives and rom files management
-
-*'''Medusa 1.0.3b''' ''released''
-**Re-factored interface
-**Dropping splash window (no remorse)
-**Application-nested Basilisk emulator (no need to download it anymore)
+*'''Medusa 1.2b''' - [[in progress | Requested features]]
 
 *'''[[Medusa 1.1.0b | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]]''' ''released''
 **'''Build 1'''
@@ -113,3 +54,64 @@
 ***Re-factored Disk image recognition work-flow
 ***Added "open" buttons in Assets Manager
 ***Changed "open" windows for sheets
+
+*'''Medusa 1.0.3b''' ''released''
+**Re-factored interface
+**Dropping splash window (no remorse)
+**Application-nested Basilisk emulator (no need to download it anymore)
+
+*'''Medusa 1.0.2b''' ''released''
+**The main window's interface is redesigned to be more intuitive
+**There are more options on the Virtual Machine's creation
+**Fixed the computer model and ROM information, mistakenly mixed up
+**New ability to duplicate a Virtual Machine
+**Details window was renamed "Settings"
+**New memory settings available
+**New "assets" window to join together drives and rom files management
+
+*'''Medusa 1.0.1b''' ''released''
+**Added support for shared directory on Virtual Machines
+**New splash window explaining the basic workflow of the application
+
+*'''Medusa 1.0.0b''' - ''released''
+**Ability to store a list of ROM files
+**Ability to store a list of Disk files with extensions DSK and HFV
+**Ability to create different Virtual Machines provided there are ROM files
+**Ability to set the disks available for a given Virtual Machine
+**Ability to choose a boot disk in the list
+**Ability to change display settings
+**Ability to execute a fixed-path Basilisk II application
+
+*'''Medusa 1.0.0a4''' - not released
+**Basic interface to test ROM
+**Basic interface to test edition
+**Drag & drop support
+**Preferences interface
+**Emulator launching capability
+
+*'''Medusa 1.0.0a3''' - not released
+**Working inclusion of data
+**Basic saving action for preferences file
+
+*'''Medusa 1.0.0a2''' - not released
+**Re-factored view
+**Disks retrieved from database, binding to view
+**Disk capacity and name of mac model from ROM file
+**Changing database to SQLite format
+**Virtual machine creation's action
+**Secondary view renamed "details"
+
+*'''Medusa 1.0.0a1''' - not released
+**Basic icon
+**Basic interface design
+**Basic controllers
+**Abstracting data access in model class
+**Basic list view
+**Basic secondary view
+**Basic view bindings for secondary view
+
+*'''Medusa pre-alpha''' - not released
+**Data-model's initial structure with basic entities and relationships
+**Database filled with real-world examples
+**Basic bindings and display of data
+**Basic ROM files access and guessing
