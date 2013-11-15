@@ -32,7 +32,7 @@
 **Preferences interface
 **Emulator launching capability
 
-*[[Medusa 1.0.0b]] - ''released''
+*Medusa 1.0.0b - ''released''
 **Ability to store a list of ROM files
 **Ability to store a list of Disk files with extensions DSK and HFV
 **Ability to create different Virtual Machines provided there are ROM files
@@ -41,11 +41,11 @@
 **Ability to change display settings
 **Ability to execute a fixed-path Basilisk II application
 
-*[[Medusa 1.0.1b]] ''released''
+*Medusa 1.0.1b ''released''
 **Added support for shared directory on Virtual Machines
 **New splash window explaining the basic workflow of the application
 
-*[[Medusa 1.0.2b]] ''released''
+*Medusa 1.0.2b ''released''
 **The main window's interface is redesigned to be more intuitive
 **There are more options on the Virtual Machine's creation
 **Fixed the computer model and ROM information, mistakenly mixed up
@@ -54,7 +54,7 @@
 **New memory settings available
 **New "assets" window to join together drives and rom files management
 
-*[[Medusa 1.0.3b]] ''released''
+*Medusa 1.0.3b ''released''
 **Re-factored interface
 **Dropping splash window (no remorse)
 **<s>Application-nested Basilisk emulator (no need to download it anymore)</s>
@@ -90,12 +90,12 @@
 **'''Build 6:'''
 ***Downloads emulators to Application Support directory
 ***''Fixed many memory-leaking issues''
-**'''[[Build 7 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b7]]:'''
+**[[Build 7 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b7]]:
 ***Blocks virtual machine from booting if any disks are being used by other machine
 ***Updates all Machines' icons when necessary (ROM deleted, for example)
 ***Fixed "run button state" bug that would render the button useless when window got new focus
 ***''Fixed several "managed object context" bugs''
-**'''[[Build 8 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b8]]:'''
+**[[Build 8 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b8]]:
 ***Added basic support for keyboard settings (hidden)
 ***Added hidden actions, possible to enable in the preferences:
 ****Hidden action to save preferences file
@@ -108,7 +108,7 @@
 ***''Added several advanced hidden options such as "Mac model id override"''
 **'''Build 9:'''
 ***Unsuccessful migration tests (very unstable, reverted)
-**'''[[Build 10 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]]:'''
+**[[Build 10 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]]:
 ***Re-factored ROM recognition work-flow
 ***Re-factored Disk image recognition work-flow
 ***Added "open" buttons in Assets Manager
