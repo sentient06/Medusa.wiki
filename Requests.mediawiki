@@ -33,7 +33,6 @@
 '''Not being developed:'''
 *Nothing here yet =D
 
-----
 ===Already done===
 Please check the [[Software history]]
 
