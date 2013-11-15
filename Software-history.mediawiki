@@ -1,4 +1,4 @@
-*'''Medusa 1.2b''' - [[in progress | Requested features]]
+*'''Medusa 1.2b''' - [[Requests | in progress]]
 
 *'''[[Medusa 1.1.0b | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]]''' ''released''
 **'''Build 1'''
