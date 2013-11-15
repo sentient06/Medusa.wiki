@@ -1,16 +1,19 @@
 __NOTOC__
 
 ==Introduction==
-Medusa is an open-source cocoa application designed for Mac OS X 10.6, 10.7 and 10.8. It's main goal is to make it easy and intuitive to use the Basilisk II emulator in these environments.
+Medusa is an open-source cocoa application designed for Mac OS X 10.6, 10.7 and 10.8. It's main goal is to make it easy and intuitive to use the Basilisk II and SheepShaver emulators in these environments.
+
+As for the last build, only Basilisk II is properly supported. SheepShaver's support is being implemented.
 
 ==Roadmap==
-
 *[[Requests | Requested features]]
+''In this page you can see the requests from people who tested Medusa and the progress of the development in the current version. Any requests that are unfitting at the moment will be listed below with the reason for being declined.''
 
 ==References==
+
+Here are some of the references I am using to create the relationship between Medusa and the emulators.
 *[[Basilisk II preferences on OSX and Unix]]
 *[[Sheepshaver preferences on OSX and Unix]]
 
 ==See more==
 *[[Software history]]
-*[[Requests | Requested features]]
