@@ -59,7 +59,7 @@
 **Dropping splash window (no remorse)
 **<s>Application-nested Basilisk emulator (no need to download it anymore)</s>
 
-*Medusa 1.1.0b ''released''
+*[[Medusa 1.1.0b | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]] ''released''
 **'''Build 1'''
 ***Removed Basilisk II's invisible preferences file from the user's home directory
 ***Medusa accepts .img and .dmg files as disk images
@@ -90,12 +90,12 @@
 **'''Build 6:'''
 ***Downloads emulators to Application Support directory
 ***''Fixed many memory-leaking issues''
-**'''Build 7:'''
+**'''[[Build 7 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b7]]:'''
 ***Blocks virtual machine from booting if any disks are being used by other machine
 ***Updates all Machines' icons when necessary (ROM deleted, for example)
 ***Fixed "run button state" bug that would render the button useless when window got new focus
 ***''Fixed several "managed object context" bugs''
-**'''Build 8:'''
+**'''[[Build 8 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b8]]:'''
 ***Added basic support for keyboard settings (hidden)
 ***Added hidden actions, possible to enable in the preferences:
 ****Hidden action to save preferences file
@@ -108,7 +108,7 @@
 ***''Added several advanced hidden options such as "Mac model id override"''
 **'''Build 9:'''
 ***Unsuccessful migration tests (very unstable, reverted)
-**'''Build 10:'''
+**'''[[Build 10 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]]:'''
 ***Re-factored ROM recognition work-flow
 ***Re-factored Disk image recognition work-flow
 ***Added "open" buttons in Assets Manager
