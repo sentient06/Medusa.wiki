@@ -15,13 +15,13 @@
 ***''<s>Detect emulator according to current ROM file</s> (done)''
 ***''<s>Change Model Id selection to reflect emulator's supported models</s> (done)''
 ***''Display emulators' list according to ROM file, choose most used, then first available emulator (in progress)''
-***Change processor settings interface according to emulator
-***Change JIT settings interface according to emulator
 '''Scheduled for next build:'''
 *OS recognition in disk files
 *Ability to kill emulator process
 *Support for SheepShaver - Part II
 **Add SheepShaver preferences in the interface
+***Change processor settings interface according to emulator (moved from build 1)
+***Change JIT settings interface according to emulator (moved from build 1)
 *Add complete support for keyboard settings
 *Ability to delete Basilisk II's awful NVRAM file
 '''In the near future:'''
