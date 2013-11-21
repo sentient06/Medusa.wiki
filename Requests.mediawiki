@@ -16,7 +16,7 @@
 ***''<s>Change Model Id selection to reflect emulator's supported models</s> (done)''
 ***''Display emulators' list according to ROM file, choose most used, then first available emulator (in progress)''
 '''Scheduled for next build:'''
-*OS recognition in disk files
+*''Ability to identify the OS installed in the disk images (in progress)''
 *Ability to kill emulator process
 *Support for SheepShaver - Part II
 **Add SheepShaver preferences in the interface
