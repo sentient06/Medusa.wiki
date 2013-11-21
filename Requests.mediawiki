@@ -35,7 +35,7 @@
 *Ability to detect current screen resolution (use in video settings)
 *''Medusa's Help (stuck)''
 '''Under the hood changes:'''
-*Nothing here yet
+*''<s>Major re-factoring to detect emulator's supported models</s> (alpha build 1)''
 '''Not being developed:'''
 *Nothing here yet =D
 
