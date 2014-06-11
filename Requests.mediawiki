@@ -4,12 +4,15 @@
 *Ability to delete the NVRAM file
 *Support for the keycodes file
 *Ability to import existent preferences
+*Ability to resolve path of files that moved or were renamed
 ===Current progress===
 '''Still in progress (v1.1.1a1):''
 *Support for SheepShaver - Part I
 **''<s>Ability to parse SheepShaver from the Application Support Directory</s> (done)''
 **''<s>Support for New World ROMs</s> (done)''
 **''<s>Remove legacy ROM fields in core-data</s> (done)''
+**''<s>Change ROM path to alias</s> (done)''
+**''<s>Change Disk Image path to alias</s> (done)''
 **''Update old bindings and interface (in progress)''
 ***''Observe ROM file setting's change (in progress)''
 ***''<s>Detect emulator according to current ROM file</s> (done)''
