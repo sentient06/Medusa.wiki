@@ -18,6 +18,13 @@
 ***''<s>Detect emulator according to current ROM file</s> (done)''
 ***''<s>Change Model Id selection to reflect emulator's supported models</s> (done)''
 ***''Display emulators' list according to ROM file, choose most used, then first available emulator (in progress)''
+****''<s>Re-factored VM bindings to match ROM file Gestalt models</s> (done)''
+**Fixed bugs
+***''<s>Fixed conflict with MacROMan's "ROM Image" file types that would stop the ROM files from being recognised in drag&drop operations</s> (done)''
+***''<s>Fixed issue that would delete virtual machines when a ROM file was deleted</s> (done)''
+***''<s>Fixed leaking issues</s> (done)''
+***''<s>Updated deprecated code</s> (done)''
+
 '''Scheduled for next build:'''
 *''Ability to identify the OS installed in the disk images (in progress)''
 *Ability to kill emulator process
