@@ -14,10 +14,10 @@
 **''<s>Change ROM path to alias</s> (done)''
 **''<s>Change Disk Image path to alias</s> (done)''
 **''Update old bindings and interface (in progress)''
-***''Observe ROM file setting's change (in progress)''
+***''<s>Observe ROM file setting's change</s> (done: traces path change and deletion)''
 ***''<s>Detect emulator according to current ROM file</s> (done)''
 ***''<s>Change Model Id selection to reflect emulator's supported models</s> (done)''
-***''Display emulators' list according to ROM file, choose most used, then first available emulator (in progress)''
+***''<s>Display emulators' list according to ROM file, choose most used, then first available emulator</s> (moved)''
 ****''<s>Re-factored VM bindings to match ROM file Gestalt models</s> (done)''
 **Fixed bugs
 ***''<s>Fixed conflict with MacROMan's "ROM Image" file types that would stop the ROM files from being recognised in drag&drop operations</s> (done)''
@@ -41,6 +41,7 @@
 *Delete NVRAM file when all instances of emulator are dead
 *Add preference option for the users who prefer to keep the NVRAM file
 '''Maybe next version:'''
+*''Display emulators' list according to ROM file, choose most used, then first available emulator (moved from build 1)''
 *Make retina icon (bloody hell)
 *Ability to detect current screen resolution (use in video settings)
 *''Medusa's Help (stuck)''
