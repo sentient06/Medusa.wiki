@@ -1,6 +1,9 @@
-*'''Medusa 1.1.1a1 ~ 1.2b?''' - ''[[Requests | in progress]]''
-
-
+*'''Medusa 1.2b?''' - ''[[Requests | in progress]]''
+**'''Build 1:'''
+**Re-designed interface
+**Re-factored models to follow gestalt IDs
+**Model selection now is biased by the current ROM file being used
+**Added preference option to use classic model selection (Mac IIci or Quadra 900)
 *'''[[Medusa 1.1.0b | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]]''' ''released''
 **<b>[[Build 10 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]]:</b>
 ***Re-factored ROM recognition work-flow
