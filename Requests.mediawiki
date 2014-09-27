@@ -36,12 +36,12 @@
 ***Change processor settings interface according to emulator (moved from build 1)
 ***Change JIT settings interface according to emulator (moved from build 1)
 *''<s>Add complete support for keyboard settings</s> (done)''
-*Ability to delete Basilisk II's awful NVRAM file
+*''<s>Ability to delete Basilisk II's awful NVRAM file</s> (done)''
 '''In the near future:'''
 *Support for SheepShaver - Part III
 **Add the settings support in the preferences file class
 **Try to execute
-*Delete NVRAM file when all instances of emulator are dead
+*''<s>Delete NVRAM file when all instances of emulator are dead</s> (done)''
 *Add preference option for the users who prefer to keep the NVRAM file
 '''Maybe next version:'''
 *''Display emulators' list according to ROM file, choose most used, then first available emulator (moved from build 1)''
