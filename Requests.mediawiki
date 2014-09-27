@@ -7,6 +7,10 @@
 *Ability to resolve path of files that moved or were renamed
 ===Current progress===
 '''Still in progress (v1.2.0a1 = v1.1.1a1):''
+*''<s>Ability to kill emulator's process</s> (done)''
+*''<s>Removed "play" button and added "on/off" button instead</s> (done)''
+*''<s>Ability to lock virtual machine when it is running</s> (done)''
+*''<s>Ability to locate files in assets manager (refer to alias tasks)</s> (done)''
 *Support for SheepShaver - Part I
 **''<s>Ability to parse SheepShaver from the Application Support Directory</s> (done)''
 **''<s>Support for New World ROMs</s> (done)''
@@ -24,9 +28,7 @@
 ***''<s>Fixed issue that would delete virtual machines when a ROM file was deleted</s> (done)''
 ***''<s>Fixed leaking issues</s> (done)''
 ***''<s>Updated deprecated code</s> (done)''
-*''<s>Ability to kill emulator's process</s> (done)''
-*''<s>Removed "play" button and added "on/off" button instead</s> (done)''
-*''<s>Ability to lock virtual machine when it is running</s> (done)''
+
 '''Scheduled for next build:'''
 *''Ability to identify the OS installed in the disk images (in progress)''
 *Support for SheepShaver - Part II
