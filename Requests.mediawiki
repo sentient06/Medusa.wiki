@@ -6,7 +6,7 @@
 *Ability to import existent preferences
 *Ability to resolve path of files that moved or were renamed
 ===Current progress===
-'''Still in progress (v1.2.0a1 [= v1.1.1a1]):''
+'''Still in progress (v1.2.0a1 = v1.1.1a1):''
 *Support for SheepShaver - Part I
 **''<s>Ability to parse SheepShaver from the Application Support Directory</s> (done)''
 **''<s>Support for New World ROMs</s> (done)''
