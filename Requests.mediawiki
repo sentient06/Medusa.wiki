@@ -35,7 +35,7 @@
 **Add SheepShaver preferences in the interface
 ***Change processor settings interface according to emulator (moved from build 1)
 ***Change JIT settings interface according to emulator (moved from build 1)
-*''Add complete support for keyboard settings (in progress)''
+*''<s>Add complete support for keyboard settings</s> (done)''
 *Ability to delete Basilisk II's awful NVRAM file
 '''In the near future:'''
 *Support for SheepShaver - Part III
