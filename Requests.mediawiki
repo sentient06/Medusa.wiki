@@ -1,10 +1,10 @@
 ===Requests for next release===
 *Ability to identify the OS installed in the disk images
-*Ability to ''really'' kill the emulator's process
-*Ability to delete the NVRAM file
-*Support for the keycodes file
+*''<s>Ability to ''really'' kill the emulator's process</s> (done)''
+*''<s>Ability to delete the NVRAM file</s> (done)''
+*''<s>Support for the keycodes file</s> (partially done)''
 *Ability to import existent preferences
-*Ability to resolve path of files that moved or were renamed
+*''<s>Ability to resolve path of files that moved or were renamed</s> (done)''
 ===Current progress===
 '''Still in progress (v1.2.0a1 = v1.1.1a1):''
 *''<s>Ability to kill emulator's process</s> (done)''
