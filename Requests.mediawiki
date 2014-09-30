@@ -6,45 +6,23 @@
 *Ability to import existent preferences
 *''<s>Ability to resolve path of files that moved or were renamed</s> (done)''
 ===Current progress===
-'''Still in progress (v1.2.0a1 = v1.1.1a1):''
-*''<s>Ability to kill emulator's process</s> (done)''
-*''<s>Removed "play" button and added "on/off" button instead</s> (done)''
-*''<s>Ability to lock virtual machine when it is running</s> (done)''
-*''<s>Ability to locate files in assets manager (refer to alias tasks)</s> (done)''
-*Support for SheepShaver - Part I
-**''<s>Ability to parse SheepShaver from the Application Support Directory</s> (done)''
-**''<s>Support for New World ROMs</s> (done)''
-**''<s>Remove legacy ROM fields in core-data</s> (done)''
-**''<s>Change ROM path to alias</s> (done)''
-**''<s>Change Disk Image path to alias</s> (done)''
-**''<s>Update old bindings and interface</s> (done)''
-***''<s>Observe ROM file setting's change</s> (done: traces path change and deletion)''
-***''<s>Detect emulator according to current ROM file</s> (done)''
-***''<s>Change Model Id selection to reflect emulator's supported models</s> (done)''
-***''<s>Display emulators' list according to ROM file, choose most used, then first available emulator</s> (moved)''
-****''<s>Re-factored VM bindings to match ROM file Gestalt models</s> (done)''
-**Fixed bugs
-***''<s>Fixed conflict with MacROMan's "ROM Image" file types that would stop the ROM files from being recognised in drag&drop operations</s> (done)''
-***''<s>Fixed issue that would delete virtual machines when a ROM file was deleted</s> (done)''
-***''<s>Fixed leaking issues</s> (done)''
-***''<s>Updated deprecated code</s> (done)''
-
-'''Scheduled for next build:'''
+'''Still in progress (v1.2.0a3):''
+*''Display emulators' list according to ROM file, choose most used, then first available emulator (in progress)''
 *''Ability to identify the OS installed in the disk images (in progress)''
 *Support for SheepShaver - Part II
 **Add SheepShaver preferences in the interface
 ***Change processor settings interface according to emulator (moved from build 1)
 ***Change JIT settings interface according to emulator (moved from build 1)
-*''<s>Add complete support for keyboard settings</s> (done)''
-*''<s>Ability to delete Basilisk II's awful NVRAM file</s> (done)''
-'''In the near future:'''
+*''Add support for tailored keycodes file on keyboard settings (in progress)''
+'''Scheduled for next build:'''
 *Support for SheepShaver - Part III
 **Add the settings support in the preferences file class
 **Try to execute
-*''<s>Delete NVRAM file when all instances of emulator are dead</s> (done)''
-*Add preference option for the users who prefer to keep the NVRAM file
-'''Maybe next version:'''
+'''In the near future:'''
 *''Display emulators' list according to ROM file, choose most used, then first available emulator (moved from build 1)''
+*Have a toggle button per line in the VM's list window
+*Add ability to export a self-contained VM
+'''Maybe next version:'''
 *Make retina icon (bloody hell)
 *Ability to detect current screen resolution (use in video settings)
 *''Medusa's Help (stuck)''
