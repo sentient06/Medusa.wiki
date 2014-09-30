@@ -6,6 +6,9 @@
 **'''Build 1:'''
 ***Re-factored store coordinator code to simplify migrations
 ***Added migration from version 1.1b
+***Added ability to delete Basilisk II's awful XPRAM file
+***Deletes XPRAM file when all instances of emulator are dead
+***Added preference option for the users who prefer to keep the XPRAM file
 ***Re-designed interface
 ***Re-factored models to match gestalt IDs
 ***Model selection now is biased by the current ROM file being used
