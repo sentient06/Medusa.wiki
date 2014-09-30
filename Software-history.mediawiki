@@ -1,4 +1,6 @@
 *'''Medusa 1.2b''' - ''[[Requests | in progress]]''
+**'''Build 3:'''
+***''[[Requests | In progress]]''
 **<b>[[Build 2 | https://github.com/sentient06/Medusa/releases/tag/v1.2.0b2]]:</b>
 ***Fixed major bug that would stop Medusa from starting up due to missing database file.
 **'''Build 1:'''
