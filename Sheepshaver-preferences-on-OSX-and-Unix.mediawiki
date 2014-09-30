@@ -1,5 +1,3 @@
-Sheepshaver
-
 I am still organising this content. Most of the options work just like Basilisk's. Be patient.
 
 Common preferences items (those which exist on all platforms)
@@ -23,11 +21,9 @@ Each line in this file has the format "keyword value" and describes one preferen
 ----
 ===*Ignore Illegal Instructions===
 Usage:
- ignoreillegal <>
+ ignoreillegal <"true" or "false">
 
-TYPE_BOOLEAN, false
-
-ignore illegal instructions
+Ignores illegal instructions. Default value is "false".
 
 ----
 ===Rom file===
@@ -126,6 +122,8 @@ General note: To use TCP/IP from MacOS, you should assign a different IP address
 
 In OSX, the value usually used for the ethernet setting is <code>slirp</code>.
 
+  The information ahead is not confirmed (imported from Basilisk II).
+
 For Mountain Lion upwards, a driver called <code>tap</code> can be used to enable AppleTalk support with the value <code>etherhelper/tap0/bridge0/en0</code>.
 
 Refer to [[http://www.emaculation.com/forum/viewtopic.php?f=6&t=8067]] for more details.
@@ -199,6 +197,8 @@ Full-screen display using the XFree86 DGA extension. The color depth (8/15/24 bi
 
 If both width and height are set to 0: <code>dga/0/0</code> it results in a "complete screen mode".
 
+  The information ahead is not confirmed (imported from Basilisk II).
+
 '''If Basilisk II was configured with "--enable-fbdev-dga":'''
 
  dga/<frame buffer name>
@@ -217,28 +217,21 @@ The default is "8". Under Unix/X11, a value of "0" selects a "dynamic" update mo
 
 ====*Window Modes====
 Usage:
- windowmodes <>
+ windowmodes <"true" or "false">
 
-TYPE_INT32, false
-
-bitmap of allowed window video modes
+Bitmap of allowed windowed video modes. Default value is "false".
 
 ====*Screen Modes====
 Usage:
- screenmodes <>
+ screenmodes <"true" or "false">
 
-TYPE_INT32, false
-
-bitmap of allowed fullscreen video modes
-
+Bitmap of allowed fullscreen video modes. Default value is "false".
 
 ===*QuickDraw Acceleration===
 Usage:
- gfxaccel <>
+ gfxaccel <"true" or "false">
 
-TYPE_BOOLEAN, false, default true
-
-turn on QuickDraw acceleration
+Turns on QuickDraw acceleration. Default value is "true".
 
 ----
 ===Serial ports===
@@ -384,22 +377,16 @@ Set this to "true" to disable the GUI preferences editor and GUI error alerts. A
 
 ===*No clipboard conversion===
 Usage:
- noclipconversion <>
+ noclipconversion <"true" or "false">
 
-TYPE_BOOLEAN, false
-
-don't convert clipboard contents
+Don't convert clipboard contents. Default value is "false".
 
 ===*No network===
 Usage:
- nonet <>
+ nonet <"true" or "false">
 
-TYPE_BOOLEAN, false
-
-don't use Ethernet
+Don't use Ethernet. Default value is "false".
 
 -----
 
-
-Boolean options are specified as '--OPTION true|on|yes' or
-'--OPTION false|off|no'.
+Boolean options are parsed as 'true|on|yes' or 'false|off|no'.
