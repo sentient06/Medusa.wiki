@@ -348,8 +348,6 @@ Usage:
 
 Sleeps when idle. Default value is "true".
 
-Unknown
-
 ----
 ==Negatives==
 
