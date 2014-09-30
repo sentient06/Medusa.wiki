@@ -10,6 +10,7 @@
 ***Deletes XPRAM file when all instances of emulator are dead
 ***Added preference option for the users who prefer to keep the XPRAM file
 ***Re-designed interface
+***Added default keycodes file and keyboard settings
 ***Re-factored models to match gestalt IDs
 ***Model selection now is biased by the current ROM file being used
 ***Added preference option to use classic model selection (Mac IIci or Quadra 900)
