@@ -1,3 +1,5 @@
+Sheepshaver
+
 I am still organising this content. Most of the options work just like Basilisk's. Be patient.
 
 Common preferences items (those which exist on all platforms)
@@ -47,11 +49,13 @@ Allocate "bytes" bytes of RAM for MacOS system and application memory.
 
 The value given will be rounded down to the nearest multiple of 1MB.
 
-If you are using a '''Mac Classic ROM''', the maximum available value is 4MB and higher values will be ignored. The default is 8MB.
+If you are using a '''Mac Classic ROM''', the maximum available value is 4MB and higher values will be ignored. The default is 16MB.
 
 ''Tests suggest there is a limit of 1GB (1024MB).''
 
 ====Illegal Memory Access====
+
+(Platform-specific)
 
 Usage:
  ignoresegv <"true" or "false">
@@ -106,6 +110,34 @@ Specify MacOS driver number of boot volume. "0" (the default) means "boot from f
 
 ----
 ===Networking===
+
+====Ethernet====
+
+(Platform-specific)
+
+Usage:
+ ether <ethernet card description>
+
+This item describes the Ethernet card to be used for Ethernet networking by SheepShaver. If no "ether" line is given, Ethernet networking is disabled (although the Ethernet driver of SheepShaver will behave like a "dummy" Ethernet card in this case). The "ethernet card description" is a platform-dependant description of an ethernet card.
+
+General note: To use TCP/IP from MacOS, you should assign a different IP address to the MacOS (entered into the MacOS TCP/IP (or MacTCP) control panel). Otherwise there will be confusion about which operating system will handle incoming packets.
+
+=====OSX=====
+
+In OSX, the value usually used for the ethernet setting is <code>slirp</code>.
+
+For Mountain Lion upwards, a driver called <code>tap</code> can be used to enable AppleTalk support with the value <code>etherhelper/tap0/bridge0/en0</code>.
+
+Refer to [[http://www.emaculation.com/forum/viewtopic.php?f=6&t=8067]] for more details.
+
+====Network configuration script====
+
+(Platform-specific)
+
+  --etherconfig STRING
+    path of network config script [default=none]
+
+Unknown
 
 ====Shared folder====
 
@@ -204,7 +236,7 @@ bitmap of allowed fullscreen video modes
 Usage:
  gfxaccel <>
 
-TYPE_BOOLEAN, false
+TYPE_BOOLEAN, false, default true
 
 turn on QuickDraw acceleration
 
@@ -248,6 +280,49 @@ There are two "Reserved Resource Type Names":
 
 Basilisk's keyboard layout is the KCAP value.
 
+====Keycodes====
+
+(Platform-specific)
+
+Usage:
+ keycodes <"true" or "false">
+ keycodefile <keycodes file path>
+
+By default, the X11 event handler in SheepShaver uses KeySyms to translate keyboard event to Mac keycodes. While this method is very compatible and ought to work with all X servers, it only works well if your keyboard has a US layout. If you set "keycodes" to "true", SheepShaver will use raw keycodes instead of KeySyms. The keycode depends only on the physical location of a key on the keyboard and not on the selected keymap. Unfortunately it depends on the X server being used and possibly also on the type of keyboard attached. So SheepShaver needs a table to translate X keycodes to Mac keycodes.
+
+This table is read by default from <code>/usr/local/share/BasiliskII/keycodes</code> unless you specify a different file with the "keycodefile" item. A sample keycode file is included with SheepShaver.
+
+====Mouse wheel====
+
+=====Mode=====
+
+(Platform-specific)
+
+Usage:
+ mousewheelmode <mode>
+
+If you have a mouse with a wheel, this option specifies whether moving the wheel will be reported to the MacOS as "Page up/down" (mode 0) or "Cursor up/down" (mode 1) keys.
+
+=====Number of lines=====
+
+(Platform-specific)
+
+Usage:
+ mousewheellines <number of lines>
+
+If "mousewheelmode" is set to mode 1 (Cursor up/down), this option sets the number of key events sent to MacOS for each wheel movement (the number of lines to scroll).
+
+----
+===Sound===
+
+(Platform-specific)
+
+Usage:
+ dsp <device name>
+ mixer <device name>
+
+Under Linux and FreeBSD, this specifies the devices to be used for sound output and volume control, respectively. The defaults are <code>/dev/dsp</code> and <code>/dev/mixer</code>.
+
 ----
 ==JIT settings==
 
@@ -267,6 +342,20 @@ Usage:
 TYPE_BOOLEAN, false
 
 enable 68k DR emulator
+
+----
+==Others==
+
+===*Sleep===
+
+(Platform-specific)
+
+Usage:
+ idlewait <"true" or "false">
+
+Sleeps when idle. Default value is "true".
+
+Unknown
 
 ----
 ==Negatives==
@@ -309,126 +398,8 @@ TYPE_BOOLEAN, false
 
 don't use Ethernet
 
-----
+-----
 
-Default values for preferences items
-
-	PrefsAddInt32("bootdriver", 0);
-	PrefsAddInt32("bootdrive", 0);
-	PrefsAddInt32("ramsize", 16 * 1024 * 1024);
-	PrefsAddInt32("frameskip", 8);
-	PrefsAddBool("gfxaccel", true);
-	PrefsAddBool("nocdrom", false);
-	PrefsAddBool("nonet", false);
-	PrefsAddBool("nosound", false);
-	PrefsAddBool("nogui", false);
-	PrefsAddBool("noclipconversion", false);
-	PrefsAddBool("ignoresegv", false);
-	PrefsAddBool("ignoreillegal", false);
-
-#if USE_JIT
-	// JIT compiler specific options
-	PrefsAddBool("jit", true);
-#else
-	PrefsAddBool("jit", false);
-#endif
-	PrefsAddBool("jit68k", false);
-
-	PrefsAddInt32("keyboardtype", 5);
-
-----
-
-Unix options:
-  --display STRING
-    X display to use
-
-General options:
-  --disk STRING
-    device/file name of Mac volume [default=none]
-  --floppy STRING
-    device/file name of Mac floppy drive [default=none]
-  --cdrom STRING
-    device/file names of Mac CD-ROM drive [default=none]
-  --extfs STRING
-    root path of ExtFS [default=/]
-  --scsi0 STRING
-    SCSI target for Mac SCSI ID 0 [default=none]
-  --scsi1 STRING
-    SCSI target for Mac SCSI ID 1 [default=none]
-  --scsi2 STRING
-    SCSI target for Mac SCSI ID 2 [default=none]
-  --scsi3 STRING
-    SCSI target for Mac SCSI ID 3 [default=none]
-  --scsi4 STRING
-    SCSI target for Mac SCSI ID 4 [default=none]
-  --scsi5 STRING
-    SCSI target for Mac SCSI ID 5 [default=none]
-  --scsi6 STRING
-    SCSI target for Mac SCSI ID 6 [default=none]
-  --screen STRING
-    video mode [default=none]
-  --windowmodes NUMBER
-    bitmap of allowed window video modes [default=0]
-  --screenmodes NUMBER
-    bitmap of allowed fullscreen video modes [default=0]
-  --seriala STRING
-    device name of Mac serial port A [default=/dev/cu.Bluetooth-Modem]
-  --serialb STRING
-    device name of Mac serial port B [default=/dev/null]
-  --rom STRING
-    path of ROM file [default=none]
-  --bootdrive NUMBER
-    boot drive number [default=0]
-  --bootdriver NUMBER
-    boot driver number [default=0]
-  --ramsize NUMBER
-    size of Mac RAM in bytes [default=16777216]
-  --frameskip NUMBER
-    number of frames to skip in refreshed video modes [default=8]
-  --gfxaccel BOOL
-    turn on QuickDraw acceleration [default=true]
-  --nocdrom BOOL
-    don't install CD-ROM driver [default=false]
-  --nonet BOOL
-    don't use Ethernet [default=false]
-  --nosound BOOL
-    don't enable sound output [default=false]
-  --nogui BOOL
-    disable GUI [default=false]
-  --noclipconversion BOOL
-    don't convert clipboard contents [default=false]
-  --ignoresegv BOOL
-    ignore illegal memory accesses [default=false]
-  --ignoreillegal BOOL
-    ignore illegal instructions [default=false]
-  --jit BOOL
-    enable JIT compiler [default=true]
-  --jit68k BOOL
-    enable 68k DR emulator [default=false]
-  --keyboardtype NUMBER
-    hardware keyboard type [default=5]
-
-Platform-specific options:
-  --ether STRING
-    device name of Mac ethernet adapter [default=none]
-  --etherconfig STRING
-    path of network config script [default=none]
-  --keycodes BOOL
-    use keycodes rather than keysyms to decode keyboard [default=false]
-  --keycodefile STRING
-    path of keycode translation file [default=none]
-  --mousewheelmode NUMBER
-    mouse wheel support mode (0=page up/down, 1=cursor up/down) [default=1]
-  --mousewheellines NUMBER
-    number of lines to scroll in mouse wheel mode 1 [default=3]
-  --dsp STRING
-    audio output (dsp) device name [default=/dev/dsp]
-  --mixer STRING
-    audio mixer device name [default=/dev/mixer]
-  --ignoresegv BOOL
-    ignore illegal memory accesses [default=false]
-  --idlewait BOOL
-    sleep when idle [default=true]
 
 Boolean options are specified as '--OPTION true|on|yes' or
 '--OPTION false|off|no'.
