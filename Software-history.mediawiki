@@ -1,9 +1,30 @@
 *'''Medusa 1.2b''' - ''[[Requests | in progress]]''
+**<b>[[Build 2 | https://github.com/sentient06/Medusa/releases/tag/v1.2.0b2]]:</b>
+***Fixed major bug that would stop Medusa from starting up due to missing database file.
 **'''Build 1:'''
+***Re-factored store coordinator code to simplify migrations
+***Added migration from version 1.1b
 ***Re-designed interface
-***Re-factored models to follow gestalt IDs
+***Re-factored models to match gestalt IDs
 ***Model selection now is biased by the current ROM file being used
 ***Added preference option to use classic model selection (Mac IIci or Quadra 900)
+***Added ability to kill emulator's process
+***Removed "play" button and added "toggle" ("on/off") button instead
+***Added ability to lock virtual machine when it is running
+***Added partial support for SheepShaver (Part I):
+****Added ability to parse SheepShaver from the Application Support Directory
+****Added support for New World ROMs
+****Removed legacy ROM fields in core-data
+***Changed ROM and Disk Image path to alias
+***Added ability to locate files in assets manager
+***Updated old bindings and interface:
+****Medusa now observe ROM file settings and change available model ids accordingly
+****Re-factored VM bindings to match ROM file Gestalt models
+***Fixed bugs:
+****Fixed conflict with MacROMan's "ROM Image" file types that would stop the ROM files from being recognised in drag&drop operations
+****Fixed issue that would delete virtual machines when a ROM file was deleted
+****Fixed leaking issues
+****Updated deprecated code
 *'''[[Medusa 1.1.0b | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]]''' ''released''
 **<b>[[Build 10 | https://github.com/sentient06/Medusa/releases/tag/v1.1.0b10]]:</b>
 ***Re-factored ROM recognition work-flow
