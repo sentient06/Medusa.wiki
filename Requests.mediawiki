@@ -7,18 +7,19 @@
 *''<s>Ability to resolve path of files that moved or were renamed</s> (done)''
 ===Current progress===
 '''Still in progress (v1.2.0a3):''
-*''Display emulators' list according to ROM file, choose most used, then first available emulator (in progress)''
-*''Ability to identify the OS installed in the disk images (in progress)''
+*''<s>Display emulators' list according to ROM file, choose most used (not done), then first available emulator</s> (done)''
+*''<s>Ability to identify the OS installed in the disk images</s> (moved)''
 *Support for SheepShaver - Part II
 **Add SheepShaver preferences in the interface
-***Change processor settings interface according to emulator (moved from build 1)
-***Change JIT settings interface according to emulator (moved from build 1)
+***''<s>Change processor settings interface according to emulator</s> (done)''
+***''<s>Change JIT settings interface according to emulator</s> (done)''
 *''Add support for tailored keycodes file on keyboard settings (in progress)''
 '''Scheduled for next build:'''
 *Support for SheepShaver - Part III
 **Add the settings support in the preferences file class
 **Try to execute
 '''In the near future:'''
+*''Ability to identify the OS installed in the disk images (in progress)''
 *''Display emulators' list according to ROM file, choose most used, then first available emulator (moved from build 1)''
 *Have a toggle button per line in the VM's list window
 *Add ability to export a self-contained VM
