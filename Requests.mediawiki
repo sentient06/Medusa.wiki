@@ -3,7 +3,7 @@
 *''<s>Ability to '''really''' kill the emulator's process</s> (done)''
 *''<s>Ability to delete the NVRAM file</s> (done)''
 *''<s>Support for the keycodes file</s> (partially done)''
-*Ability to import existent preferences
+*''<s>Ability to import existent preferences</s> (done)''
 *''<s>Ability to resolve path of files that moved or were renamed</s> (done)''
 ===Current progress===
 '''Still in progress (v1.2.0a3):''
@@ -14,14 +14,15 @@
 ***''<s>Change processor settings interface according to emulator</s> (done)''
 ***''<s>Change JIT settings interface according to emulator</s> (done)''
 *''Add support for tailored keycodes file on keyboard settings (in progress)''
-'''Scheduled for next build:'''
 *Support for SheepShaver - Part III
-**Add the settings support in the preferences file class
-**Try to execute
+**''<s>Add the settings support in the preferences file class</s> (done)''
+**''<s>Try to execute</s> (done)''
+*Have a toggle button per line in the VM's list window
+'''Scheduled for next build:'''
+*''Nothing here''
 '''In the near future:'''
 *''Ability to identify the OS installed in the disk images (in progress)''
 *''Display emulators' list according to ROM file, choose most used, then first available emulator (moved from build 1)''
-*Have a toggle button per line in the VM's list window
 *Add ability to export a self-contained VM
 '''Maybe next version:'''
 *Make retina icon (bloody hell)
