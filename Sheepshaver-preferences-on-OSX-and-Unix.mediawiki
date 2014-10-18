@@ -1,7 +1,5 @@
 I am still organising this content. Most of the options work just like Basilisk's. Be patient.
 
-Common preferences items (those which exist on all platforms)
-
 There is no official documentation on the SheepShaver Preferences file format and the existing information is not satisfactory. I'll copy here the information I got from SheepShaver's source code and cross-reference with Basilisk II's counterparts when applicable. With time, I hope to slowly complete this list to have a convenient reference on this matter.
 
 =Configuration=
@@ -11,7 +9,7 @@ SheepShaver is configured via the preferences file, which is a text file usually
 
 If no preferences file is present, SheepShaver will create one with the default settings upon startup.
 
-The preferences file can be elsewhere if SheepShaver starts with the <code>--config</code> parameter.
+The preferences file can be nested in a ".sheepvm" bundle (folder with extension) and passed as an argument to the SheepShaver binary if it was compiled in or after 2012.
 
 ==Preferences File Format==
 
