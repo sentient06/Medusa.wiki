@@ -16,7 +16,7 @@
 *Support for SheepShaver - Part III
 **''<s>Add the settings support in the preferences file class</s> (done)''
 **''<s>Run VM</s> (done)''
-*Have a toggle button per line in the VM's list window
+*''<s>Have a toggle button per line in the VM's list window</s> (done)''
 *''<s>Medusa's Help</s> (done, rc 1, 2 and 6)''
 
 '''Scheduled for next build:'''
